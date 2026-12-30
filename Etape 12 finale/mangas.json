@@ -1,0 +1,3556 @@
+{
+  "data": [
+    {
+      "mal_id": 2,
+      "title": "Berserk",
+      "title_original": "ベルセルク",
+      "alternative_titles": [
+        "Berserk",
+        "Beruseruku"
+      ],
+      "chapters": null,
+      "score": 9.47,
+      "author": "Kentaro Miura",
+      "genres": [
+        "Dark Fantasy",
+        "Action"
+      ],
+      "date": "1989-08-25",
+      "status": "Publishing",
+      "synopsis": "Un guerrier solitaire evolue dans un monde sombre.",
+      "media": {
+        "cover": "assets/images/berserk.jpg",
+        "trailer": "assets/videos/berserk.mp4",
+        "audio": "assets/audio/berserk.mp3"
+      },
+      "characters": [
+        {
+          "name": "Guts",
+          "role": "Protagoniste",
+          "description": "Un guerrier surnomme le guerrier noir."
+        },
+        {
+          "name": "Griffith",
+          "role": "Personnage secondaire",
+          "description": "Un chef charismatique."
+        }
+      ]
+    },
+    {
+      "mal_id": 1706,
+      "title": "JoJo Part 7: Steel Ball Run",
+      "title_original": "ジョジョの奇妙な冒険 Part7 スティール・ボール・ラン",
+      "alternative_titles": [
+        "JoJo Part 7: Steel Ball Run",
+        "Steel Ball Run"
+      ],
+      "chapters": 96,
+      "score": 9.32,
+      "author": "Hirohiko Araki",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "date": "2004-01-19",
+      "status": "Finished",
+      "synopsis": "Une course à cheval à travers les États-Unis en 1890.",
+      "media": {
+        "cover": "assets/images/jojo-part-7-steel-ball-run.jpg",
+        "trailer": "assets/videos/jojo-part-7-steel-ball-run.mp4",
+        "audio": "assets/audio/jojo-part-7-steel-ball-run.mp3"
+      },
+      "characters": [
+        {
+          "name": "Johnny Joestar",
+          "role": "Protagoniste",
+          "description": "Ancien jockey paralysé."
+        },
+        {
+          "name": "Gyro Zeppeli",
+          "role": "Personnage secondaire",
+          "description": "Maître des boules d'acier."
+        }
+      ]
+    },
+    {
+      "mal_id": 656,
+      "title": "Vagabond",
+      "title_original": "バガボンド",
+      "alternative_titles": [
+        "Vagabond"
+      ],
+      "chapters": 327,
+      "score": 9.26,
+      "author": "Takehiko Inoue",
+      "genres": [
+        "Action",
+        "Historical"
+      ],
+      "date": "1998-09-03",
+      "status": "On Hiatus",
+      "synopsis": "Le parcours du sabreur Musashi Miyamoto.",
+      "media": {
+        "cover": "assets/images/vagabond.jpg",
+        "trailer": "assets/videos/vagabond.mp4",
+        "audio": "assets/audio/vagabond.mp3"
+      },
+      "characters": [
+        {
+          "name": "Musashi Miyamoto",
+          "role": "Protagoniste",
+          "description": "Guerrier en quête de force."
+        },
+        {
+          "name": "Kojiro Sasaki",
+          "role": "Personnage secondaire",
+          "description": "Sabreur sourd et prodige."
+        }
+      ]
+    },
+    {
+      "mal_id": 13,
+      "title": "One Piece",
+      "title_original": "ONE PIECE",
+      "alternative_titles": [
+        "One Piece"
+      ],
+      "chapters": null,
+      "score": 9.22,
+      "author": "Eiichiro Oda",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "date": "1997-07-22",
+      "status": "Publishing",
+      "synopsis": "Un jeune pirate cherche le trésor légendaire One Piece.",
+      "media": {
+        "cover": "assets/images/one-piece.jpg",
+        "trailer": "assets/videos/one-piece.mp4",
+        "audio": "assets/audio/one-piece.mp3"
+      },
+      "characters": [
+        {
+          "name": "Monkey D. Luffy",
+          "role": "Protagoniste",
+          "description": "Capitaine au corps élastique."
+        },
+        {
+          "name": "Roronoa Zoro",
+          "role": "Personnage secondaire",
+          "description": "Sabreur de l'équipage."
+        }
+      ]
+    },
+    {
+      "mal_id": 1,
+      "title": "Monster",
+      "title_original": "MONSTER",
+      "alternative_titles": [
+        "Monster"
+      ],
+      "chapters": 162,
+      "score": 9.15,
+      "author": "Naoki Urasawa",
+      "genres": [
+        "Mystery",
+        "Psychological"
+      ],
+      "date": "1994-12-05",
+      "status": "Finished",
+      "synopsis": "Un chirurgien traque le tueur qu'il a sauvé enfant.",
+      "media": {
+        "cover": "assets/images/monster.jpg",
+        "trailer": "assets/videos/monster.mp4",
+        "audio": "assets/audio/monster.mp3"
+      },
+      "characters": [
+        {
+          "name": "Kenzo Tenma",
+          "role": "Protagoniste",
+          "description": "Neurochirurgien japonais."
+        },
+        {
+          "name": "Johan Liebert",
+          "role": "Personnage secondaire",
+          "description": "Manipulateur insaisissable."
+        }
+      ]
+    },
+    {
+      "mal_id": 51,
+      "title": "Slam Dunk",
+      "title_original": "SLAM DUNK",
+      "alternative_titles": [
+        "Slam Dunk"
+      ],
+      "chapters": 276,
+      "score": 9.08,
+      "author": "Takehiko Inoue",
+      "genres": [
+        "Sports",
+        "Comedy"
+      ],
+      "date": "1990-09-18",
+      "status": "Finished",
+      "synopsis": "Un lycéen bagarreur découvre le basket.",
+      "media": {
+        "cover": "assets/images/slam-dunk.jpg",
+        "trailer": "assets/videos/slam-dunk.mp4",
+        "audio": "assets/audio/slam-dunk.mp3"
+      },
+      "characters": [
+        {
+          "name": "Hanamichi Sakuragi",
+          "role": "Protagoniste",
+          "description": "Débutant au grand potentiel."
+        },
+        {
+          "name": "Kaede Rukawa",
+          "role": "Personnage secondaire",
+          "description": "Joueur vedette et rival."
+        }
+      ]
+    },
+    {
+      "mal_id": 642,
+      "title": "Vinland Saga",
+      "title_original": "ヴィンランド・サガ",
+      "alternative_titles": [
+        "Vinland Saga"
+      ],
+      "chapters": null,
+      "score": 9.06,
+      "author": "Makoto Yukimura",
+      "genres": [
+        "Action",
+        "Historical"
+      ],
+      "date": "2005-04-13",
+      "status": "Finished",
+      "synopsis": "Au temps des Vikings, un jeune homme passe de la vengeance à la paix.",
+      "media": {
+        "cover": "assets/images/vinland-saga.jpg",
+        "trailer": "assets/videos/vinland-saga.mp4",
+        "audio": "assets/audio/vinland-saga.mp3"
+      },
+      "characters": [
+        {
+          "name": "Thorfinn",
+          "role": "Protagoniste",
+          "description": "Guerrier en quête de sens."
+        },
+        {
+          "name": "Askeladd",
+          "role": "Personnage secondaire",
+          "description": "Chef mercenaire rusé."
+        }
+      ]
+    },
+    {
+      "mal_id": 25,
+      "title": "Fullmetal Alchemist",
+      "title_original": "鋼の錬金術師",
+      "alternative_titles": [
+        "Fullmetal Alchemist",
+        "Hagane no Renkinjutsushi"
+      ],
+      "chapters": 116,
+      "score": 9.03,
+      "author": "Hiromu Arakawa",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "date": "2001-07-12",
+      "status": "Finished",
+      "synopsis": "Deux frères alchimistes cherchent à retrouver leurs corps.",
+      "media": {
+        "cover": "assets/images/fullmetal-alchemist.jpg",
+        "trailer": "assets/videos/fullmetal-alchemist.mp4",
+        "audio": "assets/audio/fullmetal-alchemist.mp3"
+      },
+      "characters": [
+        {
+          "name": "Edward Elric",
+          "role": "Protagoniste",
+          "description": "Alchimiste d'État."
+        },
+        {
+          "name": "Alphonse Elric",
+          "role": "Personnage secondaire",
+          "description": "Âme liée à une armure."
+        }
+      ]
+    },
+    {
+      "mal_id": 4632,
+      "title": "Oyasumi Punpun",
+      "title_original": "おやすみプンプン",
+      "alternative_titles": [
+        "Oyasumi Punpun",
+        "Goodnight Punpun"
+      ],
+      "chapters": 147,
+      "score": 9.01,
+      "author": "Inio Asano",
+      "genres": [
+        "Drama",
+        "Psychological"
+      ],
+      "date": "2007-03-15",
+      "status": "Finished",
+      "synopsis": "Le passage difficile à l'âge adulte d'un garçon.",
+      "media": {
+        "cover": "assets/images/oyasumi-punpun.jpg",
+        "trailer": "assets/videos/oyasumi-punpun.mp4",
+        "audio": "assets/audio/oyasumi-punpun.mp3"
+      },
+      "characters": [
+        {
+          "name": "Punpun Onodera",
+          "role": "Protagoniste",
+          "description": "Garçon sensible et réservé."
+        },
+        {
+          "name": "Aiko Tanaka",
+          "role": "Personnage secondaire",
+          "description": "Premier amour de Punpun."
+        }
+      ]
+    },
+    {
+      "mal_id": 70345,
+      "title": "Grand Blue",
+      "title_original": "ぐらんぶる",
+      "alternative_titles": [
+        "Grand Blue",
+        "Grand Blue Dreaming"
+      ],
+      "chapters": null,
+      "score": 9.03,
+      "author": "Kenji Inoue, Kimitake Yoshioka",
+      "genres": [
+        "Comedy"
+      ],
+      "date": "2014-04-07",
+      "status": "Publishing",
+      "synopsis": "La vie étudiante déjantée d'un club de plongée.",
+      "media": {
+        "cover": "assets/images/grand-blue.jpg",
+        "trailer": "assets/videos/grand-blue.mp4",
+        "audio": "assets/audio/grand-blue.mp3"
+      },
+      "characters": [
+        {
+          "name": "Iori Kitahara",
+          "role": "Protagoniste",
+          "description": "Étudiant découvrant la plongée."
+        },
+        {
+          "name": "Kohei Imamura",
+          "role": "Personnage secondaire",
+          "description": "Ami passionné d'anime."
+        }
+      ]
+    },
+    {
+      "mal_id": 16765,
+      "title": "Kingdom",
+      "title_original": "キングダム",
+      "alternative_titles": [
+        "Kingdom"
+      ],
+      "chapters": null,
+      "score": 9.0,
+      "author": "Yasuhisa Hara",
+      "genres": [
+        "Action",
+        "Historical"
+      ],
+      "date": "2006-01-26",
+      "status": "Publishing",
+      "synopsis": "Un orphelin veut devenir le plus grand général de Chine.",
+      "media": {
+        "cover": "assets/images/kingdom.jpg",
+        "trailer": "assets/videos/kingdom.mp4",
+        "audio": "assets/audio/kingdom.mp3"
+      },
+      "characters": [
+        {
+          "name": "Xin",
+          "role": "Protagoniste",
+          "description": "Jeune soldat ambitieux."
+        },
+        {
+          "name": "Ei Sei",
+          "role": "Personnage secondaire",
+          "description": "Roi de Qin."
+        }
+      ]
+    },
+    {
+      "mal_id": 3,
+      "title": "20th Century Boys",
+      "title_original": "20世紀少年",
+      "alternative_titles": [
+        "20th Century Boys"
+      ],
+      "chapters": 249,
+      "score": 8.95,
+      "author": "Naoki Urasawa",
+      "genres": [
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "date": "1999-09-27",
+      "status": "Finished",
+      "synopsis": "Un jeu d'enfance devient un complot mondial.",
+      "media": {
+        "cover": "assets/images/20th-century-boys.jpg",
+        "trailer": "assets/videos/20th-century-boys.mp4",
+        "audio": "assets/audio/20th-century-boys.mp3"
+      },
+      "characters": [
+        {
+          "name": "Kenji Endo",
+          "role": "Protagoniste",
+          "description": "Gérant de supérette."
+        },
+        {
+          "name": "Ami",
+          "role": "Personnage secondaire",
+          "description": "Chef mystérieux d'une secte."
+        }
+      ]
+    },
+    {
+      "mal_id": 336,
+      "title": "GTO: Great Teacher Onizuka",
+      "title_original": "GTO",
+      "alternative_titles": [
+        "GTO: Great Teacher Onizuka",
+        "Great Teacher Onizuka"
+      ],
+      "chapters": 208,
+      "score": 8.88,
+      "author": "Tooru Fujisawa",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "date": "1997-01-08",
+      "status": "Finished",
+      "synopsis": "Un ancien voyou devient professeur.",
+      "media": {
+        "cover": "assets/images/gto-great-teacher-onizuka.jpg",
+        "trailer": "assets/videos/gto-great-teacher-onizuka.mp4",
+        "audio": "assets/audio/gto-great-teacher-onizuka.mp3"
+      },
+      "characters": [
+        {
+          "name": "Eikichi Onizuka",
+          "role": "Protagoniste",
+          "description": "Professeur hors normes."
+        },
+        {
+          "name": "Azusa Fuyutsuki",
+          "role": "Personnage secondaire",
+          "description": "Collègue enseignante."
+        }
+      ]
+    },
+    {
+      "mal_id": 657,
+      "title": "Real",
+      "title_original": "リアル",
+      "alternative_titles": [
+        "Real"
+      ],
+      "chapters": null,
+      "score": 8.96,
+      "author": "Takehiko Inoue",
+      "genres": [
+        "Sports",
+        "Drama"
+      ],
+      "date": "1999-10-28",
+      "status": "Publishing",
+      "synopsis": "Des destins croisés autour du basket en fauteuil.",
+      "media": {
+        "cover": "assets/images/real.jpg",
+        "trailer": "assets/videos/real.mp4",
+        "audio": "assets/audio/real.mp3"
+      },
+      "characters": [
+        {
+          "name": "Kiyoharu Togawa",
+          "role": "Protagoniste",
+          "description": "Joueur en fauteuil."
+        },
+        {
+          "name": "Tomomi Nomiya",
+          "role": "Personnage secondaire",
+          "description": "Jeune homme en quête de rachat."
+        }
+      ]
+    },
+    {
+      "mal_id": 1224,
+      "title": "3-gatsu no Lion",
+      "title_original": "3月のライオン",
+      "alternative_titles": [
+        "3-gatsu no Lion",
+        "March Comes in Like a Lion"
+      ],
+      "chapters": null,
+      "score": 8.92,
+      "author": "Chica Umino",
+      "genres": [
+        "Drama",
+        "Slice of Life"
+      ],
+      "date": "2007-07-13",
+      "status": "Publishing",
+      "synopsis": "Un jeune joueur de shogi solitaire se reconstruit.",
+      "media": {
+        "cover": "assets/images/3-gatsu-no-lion.jpg",
+        "trailer": "assets/videos/3-gatsu-no-lion.mp4",
+        "audio": "assets/audio/3-gatsu-no-lion.mp3"
+      },
+      "characters": [
+        {
+          "name": "Rei Kiriyama",
+          "role": "Protagoniste",
+          "description": "Joueur professionnel de shogi."
+        },
+        {
+          "name": "Akari Kawamoto",
+          "role": "Personnage secondaire",
+          "description": "Aînée bienveillante."
+        }
+      ]
+    },
+    {
+      "mal_id": 104,
+      "title": "Yotsuba to!",
+      "title_original": "よつばと！",
+      "alternative_titles": [
+        "Yotsuba to!",
+        "Yotsuba&!"
+      ],
+      "chapters": null,
+      "score": 8.89,
+      "author": "Kiyohiko Azuma",
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "date": "2003-03-21",
+      "status": "Publishing",
+      "synopsis": "Le quotidien joyeux d'une petite fille curieuse.",
+      "media": {
+        "cover": "assets/images/yotsuba-to.jpg",
+        "trailer": "assets/videos/yotsuba-to.mp4",
+        "audio": "assets/audio/yotsuba-to.mp3"
+      },
+      "characters": [
+        {
+          "name": "Yotsuba Koiwai",
+          "role": "Protagoniste",
+          "description": "Enfant pleine d'énergie."
+        },
+        {
+          "name": "Koiwai",
+          "role": "Personnage secondaire",
+          "description": "Père adoptif de Yotsuba."
+        }
+      ]
+    },
+    {
+      "mal_id": 1474,
+      "title": "Ashita no Joe",
+      "title_original": "あしたのジョー",
+      "alternative_titles": [
+        "Ashita no Joe",
+        "Tomorrow's Joe"
+      ],
+      "chapters": 171,
+      "score": 8.94,
+      "author": "Asao Takamori, Tetsuya Chiba",
+      "genres": [
+        "Sports",
+        "Drama"
+      ],
+      "date": "1968-01-01",
+      "status": "Finished",
+      "synopsis": "Un jeune rebelle devient boxeur.",
+      "media": {
+        "cover": "assets/images/ashita-no-joe.jpg",
+        "trailer": "assets/videos/ashita-no-joe.mp4",
+        "audio": "assets/audio/ashita-no-joe.mp3"
+      },
+      "characters": [
+        {
+          "name": "Joe Yabuki",
+          "role": "Protagoniste",
+          "description": "Boxeur fougueux."
+        },
+        {
+          "name": "Danpei Tange",
+          "role": "Personnage secondaire",
+          "description": "Entraîneur de Joe."
+        }
+      ]
+    },
+    {
+      "mal_id": 44489,
+      "title": "Houseki no Kuni",
+      "title_original": "宝石の国",
+      "alternative_titles": [
+        "Houseki no Kuni",
+        "Land of the Lustrous"
+      ],
+      "chapters": 108,
+      "score": 8.96,
+      "author": "Haruko Ichikawa",
+      "genres": [
+        "Fantasy",
+        "Action"
+      ],
+      "date": "2012-10-25",
+      "status": "Finished",
+      "synopsis": "Des êtres de pierre précieuse défendent leur monde.",
+      "media": {
+        "cover": "assets/images/houseki-no-kuni.jpg",
+        "trailer": "assets/videos/houseki-no-kuni.mp4",
+        "audio": "assets/audio/houseki-no-kuni.mp3"
+      },
+      "characters": [
+        {
+          "name": "Phosphophyllite",
+          "role": "Protagoniste",
+          "description": "Gemme fragile en quête d'un rôle."
+        },
+        {
+          "name": "Cinnabar",
+          "role": "Personnage secondaire",
+          "description": "Gemme isolée par son poison."
+        }
+      ]
+    },
+    {
+      "mal_id": 144267,
+      "title": "Kaoru Hana wa Rin to Saku",
+      "title_original": "薫る花は凛と咲く",
+      "alternative_titles": [
+        "Kaoru Hana wa Rin to Saku",
+        "The Fragrant Flower Blooms with Dignity"
+      ],
+      "chapters": null,
+      "score": 8.88,
+      "author": "Saka Mikami",
+      "genres": [
+        "Romance",
+        "School"
+      ],
+      "date": "2021-10-20",
+      "status": "Publishing",
+      "synopsis": "Une romance entre élèves de deux lycées rivaux.",
+      "media": {
+        "cover": "assets/images/kaoru-hana-wa-rin-to-saku.jpg",
+        "trailer": "assets/videos/kaoru-hana-wa-rin-to-saku.mp4",
+        "audio": "assets/audio/kaoru-hana-wa-rin-to-saku.mp3"
+      },
+      "characters": [
+        {
+          "name": "Rintaro Tsumugi",
+          "role": "Protagoniste",
+          "description": "Garçon doux à l'air intimidant."
+        },
+        {
+          "name": "Kaoruko Waguri",
+          "role": "Personnage secondaire",
+          "description": "Lycéenne chaleureuse."
+        }
+      ]
+    },
+    {
+      "mal_id": 113138,
+      "title": "Jujutsu Kaisen",
+      "title_original": "呪術廻戦",
+      "alternative_titles": [
+        "Jujutsu Kaisen",
+        "Sorcery Fight"
+      ],
+      "chapters": 271,
+      "score": 8.52,
+      "author": "Gege Akutami",
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "date": "2018-03-05",
+      "status": "Finished",
+      "synopsis": "Un lycéen rejoint les exorcistes après avoir avalé une relique maudite.",
+      "media": {
+        "cover": "assets/images/jujutsu-kaisen.jpg",
+        "trailer": "assets/videos/jujutsu-kaisen.mp4",
+        "audio": "assets/audio/jujutsu-kaisen.mp3"
+      },
+      "characters": [
+        {
+          "name": "Yuji Itadori",
+          "role": "Protagoniste",
+          "description": "Hôte de Sukuna."
+        },
+        {
+          "name": "Satoru Gojo",
+          "role": "Personnage secondaire",
+          "description": "Exorciste très puissant."
+        }
+      ]
+    },
+    {
+      "mal_id": 116778,
+      "title": "Chainsaw Man",
+      "title_original": "チェンソーマン",
+      "alternative_titles": [
+        "Chainsaw Man"
+      ],
+      "chapters": null,
+      "score": 8.71,
+      "author": "Tatsuki Fujimoto",
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "date": "2018-12-03",
+      "status": "Finished",
+      "synopsis": "Un garçon pauvre fusionne avec son démon-tronçonneuse.",
+      "media": {
+        "cover": "assets/images/chainsaw-man.jpg",
+        "trailer": "assets/videos/chainsaw-man.mp4",
+        "audio": "assets/audio/chainsaw-man.mp3"
+      },
+      "characters": [
+        {
+          "name": "Denji",
+          "role": "Protagoniste",
+          "description": "Chasseur de démons."
+        },
+        {
+          "name": "Power",
+          "role": "Personnage secondaire",
+          "description": "Démone du sang."
+        }
+      ]
+    },
+    {
+      "mal_id": 126287,
+      "title": "Sousou no Frieren",
+      "title_original": "葬送のフリーレン",
+      "alternative_titles": [
+        "Sousou no Frieren",
+        "Frieren: Beyond Journey's End"
+      ],
+      "chapters": null,
+      "score": 8.84,
+      "author": "Kanehito Yamada, Tsukasa Abe",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "date": "2020-04-28",
+      "status": "Publishing",
+      "synopsis": "Une elfe repense ses liens après la fin d'une quête.",
+      "media": {
+        "cover": "assets/images/sousou-no-frieren.jpg",
+        "trailer": "assets/videos/sousou-no-frieren.mp4",
+        "audio": "assets/audio/sousou-no-frieren.mp3"
+      },
+      "characters": [
+        {
+          "name": "Frieren",
+          "role": "Protagoniste",
+          "description": "Magicienne elfe."
+        },
+        {
+          "name": "Fern",
+          "role": "Personnage secondaire",
+          "description": "Apprentie de Frieren."
+        }
+      ]
+    },
+    {
+      "mal_id": 90125,
+      "title": "Kaguya-sama: Love is War",
+      "title_original": "かぐや様は告らせたい",
+      "alternative_titles": [
+        "Kaguya-sama: Love is War",
+        "Kaguya-sama"
+      ],
+      "chapters": 281,
+      "score": 8.91,
+      "author": "Aka Akasaka",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "date": "2015-05-19",
+      "status": "Finished",
+      "synopsis": "Deux génies veulent que l'autre avoue son amour en premier.",
+      "media": {
+        "cover": "assets/images/kaguya-sama-love-is-war.jpg",
+        "trailer": "assets/videos/kaguya-sama-love-is-war.mp4",
+        "audio": "assets/audio/kaguya-sama-love-is-war.mp3"
+      },
+      "characters": [
+        {
+          "name": "Kaguya Shinomiya",
+          "role": "Protagoniste",
+          "description": "Vice-présidente du conseil."
+        },
+        {
+          "name": "Miyuki Shirogane",
+          "role": "Personnage secondaire",
+          "description": "Président du conseil."
+        }
+      ]
+    },
+    {
+      "mal_id": 23390,
+      "title": "Shingeki no Kyojin",
+      "title_original": "進撃の巨人",
+      "alternative_titles": [
+        "Shingeki no Kyojin",
+        "Attack on Titan"
+      ],
+      "chapters": 139,
+      "score": 8.55,
+      "author": "Hajime Isayama",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "date": "2009-09-09",
+      "status": "Finished",
+      "synopsis": "L'humanité lutte contre des géants.",
+      "media": {
+        "cover": "assets/images/shingeki-no-kyojin.jpg",
+        "trailer": "assets/videos/shingeki-no-kyojin.mp4",
+        "audio": "assets/audio/shingeki-no-kyojin.mp3"
+      },
+      "characters": [
+        {
+          "name": "Eren Yeager",
+          "role": "Protagoniste",
+          "description": "Soldat déterminé."
+        },
+        {
+          "name": "Mikasa Ackerman",
+          "role": "Personnage secondaire",
+          "description": "Combattante d'élite."
+        }
+      ]
+    },
+    {
+      "mal_id": 21,
+      "title": "Death Note",
+      "title_original": "DEATH NOTE",
+      "alternative_titles": [
+        "Death Note"
+      ],
+      "chapters": 108,
+      "score": 8.69,
+      "author": "Tsugumi Ohba, Takeshi Obata",
+      "genres": [
+        "Mystery",
+        "Supernatural",
+        "Psychological"
+      ],
+      "date": "2003-12-01",
+      "status": "Finished",
+      "synopsis": "Un carnet permet de tuer en écrivant un nom.",
+      "media": {
+        "cover": "assets/images/death-note.jpg",
+        "trailer": "assets/videos/death-note.mp4",
+        "audio": "assets/audio/death-note.mp3"
+      },
+      "characters": [
+        {
+          "name": "Light Yagami",
+          "role": "Protagoniste",
+          "description": "Lycéen surdoué."
+        },
+        {
+          "name": "L",
+          "role": "Personnage secondaire",
+          "description": "Détective hors pair."
+        }
+      ]
+    },
+    {
+      "mal_id": 26,
+      "title": "Hunter x Hunter",
+      "title_original": "HUNTER×HUNTER",
+      "alternative_titles": [
+        "Hunter x Hunter"
+      ],
+      "chapters": null,
+      "score": 8.75,
+      "author": "Yoshihiro Togashi",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "date": "1998-03-03",
+      "status": "On Hiatus",
+      "synopsis": "Un garçon devient Hunter pour retrouver son père.",
+      "media": {
+        "cover": "assets/images/hunter-x-hunter.jpg",
+        "trailer": "assets/videos/hunter-x-hunter.mp4",
+        "audio": "assets/audio/hunter-x-hunter.mp3"
+      },
+      "characters": [
+        {
+          "name": "Gon Freecss",
+          "role": "Protagoniste",
+          "description": "Jeune Hunter optimiste."
+        },
+        {
+          "name": "Killua Zoldyck",
+          "role": "Personnage secondaire",
+          "description": "Héritier d'une famille d'assassins."
+        }
+      ]
+    },
+    {
+      "mal_id": 44347,
+      "title": "One Punch-Man",
+      "title_original": "ワンパンマン",
+      "alternative_titles": [
+        "One Punch-Man",
+        "One-Punch Man"
+      ],
+      "chapters": null,
+      "score": 8.74,
+      "author": "ONE, Yusuke Murata",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "date": "2012-06-14",
+      "status": "Publishing",
+      "synopsis": "Un héros bat tout ennemi d'un seul coup et s'ennuie.",
+      "media": {
+        "cover": "assets/images/one-punch-man.jpg",
+        "trailer": "assets/videos/one-punch-man.mp4",
+        "audio": "assets/audio/one-punch-man.mp3"
+      },
+      "characters": [
+        {
+          "name": "Saitama",
+          "role": "Protagoniste",
+          "description": "Héros invincible."
+        },
+        {
+          "name": "Genos",
+          "role": "Personnage secondaire",
+          "description": "Cyborg et disciple."
+        }
+      ]
+    },
+    {
+      "mal_id": 33327,
+      "title": "Tokyo Ghoul",
+      "title_original": "東京喰種",
+      "alternative_titles": [
+        "Tokyo Ghoul"
+      ],
+      "chapters": 144,
+      "score": 8.54,
+      "author": "Sui Ishida",
+      "genres": [
+        "Action",
+        "Horror"
+      ],
+      "date": "2011-09-08",
+      "status": "Finished",
+      "synopsis": "Un étudiant devient à moitié goule.",
+      "media": {
+        "cover": "assets/images/tokyo-ghoul.jpg",
+        "trailer": "assets/videos/tokyo-ghoul.mp4",
+        "audio": "assets/audio/tokyo-ghoul.mp3"
+      },
+      "characters": [
+        {
+          "name": "Ken Kaneki",
+          "role": "Protagoniste",
+          "description": "Hybride humain-goule."
+        },
+        {
+          "name": "Touka Kirishima",
+          "role": "Personnage secondaire",
+          "description": "Goule serveuse."
+        }
+      ]
+    },
+    {
+      "mal_id": 35243,
+      "title": "Haikyuu!!",
+      "title_original": "ハイキュー!!",
+      "alternative_titles": [
+        "Haikyuu!!",
+        "Haikyu!!"
+      ],
+      "chapters": 402,
+      "score": 8.86,
+      "author": "Haruichi Furudate",
+      "genres": [
+        "Sports"
+      ],
+      "date": "2012-02-20",
+      "status": "Finished",
+      "synopsis": "Un petit joueur vise les sommets du volley.",
+      "media": {
+        "cover": "assets/images/haikyuu.jpg",
+        "trailer": "assets/videos/haikyuu.mp4",
+        "audio": "assets/audio/haikyuu.mp3"
+      },
+      "characters": [
+        {
+          "name": "Shoyo Hinata",
+          "role": "Protagoniste",
+          "description": "Attaquant bondissant."
+        },
+        {
+          "name": "Tobio Kageyama",
+          "role": "Personnage secondaire",
+          "description": "Passeur prodige."
+        }
+      ]
+    },
+    {
+      "mal_id": 11,
+      "title": "Naruto",
+      "title_original": "NARUTO",
+      "alternative_titles": [
+        "Naruto"
+      ],
+      "chapters": 700,
+      "score": 8.08,
+      "author": "Masashi Kishimoto",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "date": "1999-09-21",
+      "status": "Finished",
+      "synopsis": "Un jeune ninja rêve de devenir Hokage.",
+      "media": {
+        "cover": "assets/images/naruto.jpg",
+        "trailer": "assets/videos/naruto.mp4",
+        "audio": "assets/audio/naruto.mp3"
+      },
+      "characters": [
+        {
+          "name": "Naruto Uzumaki",
+          "role": "Protagoniste",
+          "description": "Ninja porteur du démon-renard."
+        },
+        {
+          "name": "Sasuke Uchiha",
+          "role": "Personnage secondaire",
+          "description": "Rival en quête de vengeance."
+        }
+      ]
+    },
+    {
+      "mal_id": 12,
+      "title": "Bleach",
+      "title_original": "BLEACH",
+      "alternative_titles": [
+        "Bleach"
+      ],
+      "chapters": 705,
+      "score": 7.93,
+      "author": "Tite Kubo",
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "date": "2001-08-07",
+      "status": "Finished",
+      "synopsis": "Un lycéen obtient les pouvoirs d'un Shinigami.",
+      "media": {
+        "cover": "assets/images/bleach.jpg",
+        "trailer": "assets/videos/bleach.mp4",
+        "audio": "assets/audio/bleach.mp3"
+      },
+      "characters": [
+        {
+          "name": "Ichigo Kurosaki",
+          "role": "Protagoniste",
+          "description": "Shinigami remplaçant."
+        },
+        {
+          "name": "Rukia Kuchiki",
+          "role": "Personnage secondaire",
+          "description": "Shinigami qui le guide."
+        }
+      ]
+    },
+    {
+      "mal_id": 42,
+      "title": "Dragon Ball",
+      "title_original": "ドラゴンボール",
+      "alternative_titles": [
+        "Dragon Ball"
+      ],
+      "chapters": 520,
+      "score": 8.42,
+      "author": "Akira Toriyama",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "date": "1984-11-20",
+      "status": "Finished",
+      "synopsis": "La quête des sept boules de cristal.",
+      "media": {
+        "cover": "assets/images/dragon-ball.jpg",
+        "trailer": "assets/videos/dragon-ball.mp4",
+        "audio": "assets/audio/dragon-ball.mp3"
+      },
+      "characters": [
+        {
+          "name": "Son Goku",
+          "role": "Protagoniste",
+          "description": "Guerrier saiyan."
+        },
+        {
+          "name": "Bulma",
+          "role": "Personnage secondaire",
+          "description": "Inventrice de génie."
+        }
+      ]
+    },
+    {
+      "mal_id": 75989,
+      "title": "Boku no Hero Academia",
+      "title_original": "僕のヒーローアカデミア",
+      "alternative_titles": [
+        "Boku no Hero Academia",
+        "My Hero Academia"
+      ],
+      "chapters": 431,
+      "score": 7.96,
+      "author": "Kohei Horikoshi",
+      "genres": [
+        "Action",
+        "School"
+      ],
+      "date": "2014-07-07",
+      "status": "Finished",
+      "synopsis": "Un garçon sans pouvoir rêve d'être un héros.",
+      "media": {
+        "cover": "assets/images/boku-no-hero-academia.jpg",
+        "trailer": "assets/videos/boku-no-hero-academia.mp4",
+        "audio": "assets/audio/boku-no-hero-academia.mp3"
+      },
+      "characters": [
+        {
+          "name": "Izuku Midoriya",
+          "role": "Protagoniste",
+          "description": "Héritier du One For All."
+        },
+        {
+          "name": "Katsuki Bakugo",
+          "role": "Personnage secondaire",
+          "description": "Rival explosif."
+        }
+      ]
+    },
+    {
+      "mal_id": 96792,
+      "title": "Kimetsu no Yaiba",
+      "title_original": "鬼滅の刃",
+      "alternative_titles": [
+        "Kimetsu no Yaiba",
+        "Demon Slayer"
+      ],
+      "chapters": 207,
+      "score": 8.21,
+      "author": "Koyoharu Gotouge",
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "date": "2016-02-15",
+      "status": "Finished",
+      "synopsis": "Un garçon combat les démons pour sauver sa sœur.",
+      "media": {
+        "cover": "assets/images/kimetsu-no-yaiba.jpg",
+        "trailer": "assets/videos/kimetsu-no-yaiba.mp4",
+        "audio": "assets/audio/kimetsu-no-yaiba.mp3"
+      },
+      "characters": [
+        {
+          "name": "Tanjiro Kamado",
+          "role": "Protagoniste",
+          "description": "Pourfendeur de démons."
+        },
+        {
+          "name": "Nezuko Kamado",
+          "role": "Personnage secondaire",
+          "description": "Sœur devenue démon."
+        }
+      ]
+    },
+    {
+      "mal_id": 86337,
+      "title": "Black Clover",
+      "title_original": "ブラッククローバー",
+      "alternative_titles": [
+        "Black Clover"
+      ],
+      "chapters": null,
+      "score": 8.09,
+      "author": "Yuki Tabata",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "date": "2015-02-16",
+      "status": "Publishing",
+      "synopsis": "Un garçon sans magie veut devenir Empereur-Mage.",
+      "media": {
+        "cover": "assets/images/black-clover.jpg",
+        "trailer": "assets/videos/black-clover.mp4",
+        "audio": "assets/audio/black-clover.mp3"
+      },
+      "characters": [
+        {
+          "name": "Asta",
+          "role": "Protagoniste",
+          "description": "Porteur d'anti-magie."
+        },
+        {
+          "name": "Yuno",
+          "role": "Personnage secondaire",
+          "description": "Ami et rival."
+        }
+      ]
+    },
+    {
+      "mal_id": 100448,
+      "title": "Tokyo Revengers",
+      "title_original": "東京卍リベンジャーズ",
+      "alternative_titles": [
+        "Tokyo Revengers"
+      ],
+      "chapters": 279,
+      "score": 7.78,
+      "author": "Ken Wakui",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "date": "2017-03-01",
+      "status": "Finished",
+      "synopsis": "Un homme remonte le temps pour sauver son ex.",
+      "media": {
+        "cover": "assets/images/tokyo-revengers.jpg",
+        "trailer": "assets/videos/tokyo-revengers.mp4",
+        "audio": "assets/audio/tokyo-revengers.mp3"
+      },
+      "characters": [
+        {
+          "name": "Takemichi Hanagaki",
+          "role": "Protagoniste",
+          "description": "Voyageur temporel."
+        },
+        {
+          "name": "Manjiro Sano",
+          "role": "Personnage secondaire",
+          "description": "Chef de gang."
+        }
+      ]
+    },
+    {
+      "mal_id": 100128,
+      "title": "The Promised Neverland",
+      "title_original": "約束のネバーランド",
+      "alternative_titles": [
+        "The Promised Neverland"
+      ],
+      "chapters": 181,
+      "score": 8.19,
+      "author": "Kaiu Shirai, Posuka Demizu",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "date": "2016-08-01",
+      "status": "Finished",
+      "synopsis": "Des orphelins découvrent l'horreur de leur foyer et s'évadent.",
+      "media": {
+        "cover": "assets/images/the-promised-neverland.jpg",
+        "trailer": "assets/videos/the-promised-neverland.mp4",
+        "audio": "assets/audio/the-promised-neverland.mp3"
+      },
+      "characters": [
+        {
+          "name": "Emma",
+          "role": "Protagoniste",
+          "description": "Fille optimiste et agile."
+        },
+        {
+          "name": "Norman",
+          "role": "Personnage secondaire",
+          "description": "Stratège brillant."
+        }
+      ]
+    },
+    {
+      "mal_id": 103897,
+      "title": "Dr. Stone",
+      "title_original": "Dr.STONE",
+      "alternative_titles": [
+        "Dr. Stone"
+      ],
+      "chapters": 232,
+      "score": 8.27,
+      "author": "Riichiro Inagaki, Boichi",
+      "genres": [
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "date": "2017-03-06",
+      "status": "Finished",
+      "synopsis": "Reconstruire la civilisation par la science.",
+      "media": {
+        "cover": "assets/images/dr-stone.jpg",
+        "trailer": "assets/videos/dr-stone.mp4",
+        "audio": "assets/audio/dr-stone.mp3"
+      },
+      "characters": [
+        {
+          "name": "Senku Ishigami",
+          "role": "Protagoniste",
+          "description": "Génie scientifique."
+        },
+        {
+          "name": "Taiju Oki",
+          "role": "Personnage secondaire",
+          "description": "Ami robuste et loyal."
+        }
+      ]
+    },
+    {
+      "mal_id": 119161,
+      "title": "Spy x Family",
+      "title_original": "SPY×FAMILY",
+      "alternative_titles": [
+        "Spy x Family"
+      ],
+      "chapters": null,
+      "score": 8.54,
+      "author": "Tatsuya Endo",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "date": "2019-03-25",
+      "status": "Publishing",
+      "synopsis": "Un espion fonde une fausse famille pour sa mission.",
+      "media": {
+        "cover": "assets/images/spy-x-family.jpg",
+        "trailer": "assets/videos/spy-x-family.mp4",
+        "audio": "assets/audio/spy-x-family.mp3"
+      },
+      "characters": [
+        {
+          "name": "Loid Forger",
+          "role": "Protagoniste",
+          "description": "Espion au nom de code Twilight."
+        },
+        {
+          "name": "Anya Forger",
+          "role": "Personnage secondaire",
+          "description": "Enfant télépathe."
+        }
+      ]
+    },
+    {
+      "mal_id": 126479,
+      "title": "Oshi no Ko",
+      "title_original": "【推しの子】",
+      "alternative_titles": [
+        "Oshi no Ko"
+      ],
+      "chapters": 166,
+      "score": 8.48,
+      "author": "Aka Akasaka, Mengo Yokoyari",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "date": "2020-04-23",
+      "status": "Finished",
+      "synopsis": "Les coulisses sombres du monde du spectacle.",
+      "media": {
+        "cover": "assets/images/oshi-no-ko.jpg",
+        "trailer": "assets/videos/oshi-no-ko.mp4",
+        "audio": "assets/audio/oshi-no-ko.mp3"
+      },
+      "characters": [
+        {
+          "name": "Aqua Hoshino",
+          "role": "Protagoniste",
+          "description": "Jeune homme en quête de vérité."
+        },
+        {
+          "name": "Ruby Hoshino",
+          "role": "Personnage secondaire",
+          "description": "Aspirante idole."
+        }
+      ]
+    },
+    {
+      "mal_id": 135496,
+      "title": "Dandadan",
+      "title_original": "ダンダダン",
+      "alternative_titles": [
+        "Dandadan"
+      ],
+      "chapters": null,
+      "score": 8.63,
+      "author": "Yukinobu Tatsu",
+      "genres": [
+        "Action",
+        "Supernatural",
+        "Comedy"
+      ],
+      "date": "2021-04-06",
+      "status": "Publishing",
+      "synopsis": "Deux lycéens affrontent esprits et extraterrestres.",
+      "media": {
+        "cover": "assets/images/dandadan.jpg",
+        "trailer": "assets/videos/dandadan.mp4",
+        "audio": "assets/audio/dandadan.mp3"
+      },
+      "characters": [
+        {
+          "name": "Momo Ayase",
+          "role": "Protagoniste",
+          "description": "Médium."
+        },
+        {
+          "name": "Okarun",
+          "role": "Personnage secondaire",
+          "description": "Passionné d'OVNI."
+        }
+      ]
+    },
+    {
+      "mal_id": 124719,
+      "title": "Kaiju No. 8",
+      "title_original": "怪獣8号",
+      "alternative_titles": [
+        "Kaiju No. 8"
+      ],
+      "chapters": null,
+      "score": 7.95,
+      "author": "Naoya Matsumoto",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "date": "2020-07-03",
+      "status": "Finished",
+      "synopsis": "Un nettoyeur de kaiju devient lui-même un monstre.",
+      "media": {
+        "cover": "assets/images/kaiju-no-8.jpg",
+        "trailer": "assets/videos/kaiju-no-8.mp4",
+        "audio": "assets/audio/kaiju-no-8.mp3"
+      },
+      "characters": [
+        {
+          "name": "Kafka Hibino",
+          "role": "Protagoniste",
+          "description": "Homme-kaiju."
+        },
+        {
+          "name": "Mina Ashiro",
+          "role": "Personnage secondaire",
+          "description": "Capitaine des forces de défense."
+        }
+      ]
+    },
+    {
+      "mal_id": 114745,
+      "title": "Blue Lock",
+      "title_original": "ブルーロック",
+      "alternative_titles": [
+        "Blue Lock"
+      ],
+      "chapters": null,
+      "score": 8.58,
+      "author": "Muneyuki Kaneshiro, Yusuke Nomura",
+      "genres": [
+        "Sports"
+      ],
+      "date": "2018-08-01",
+      "status": "Publishing",
+      "synopsis": "Un programme extrême pour former le meilleur attaquant.",
+      "media": {
+        "cover": "assets/images/blue-lock.jpg",
+        "trailer": "assets/videos/blue-lock.mp4",
+        "audio": "assets/audio/blue-lock.mp3"
+      },
+      "characters": [
+        {
+          "name": "Yoichi Isagi",
+          "role": "Protagoniste",
+          "description": "Attaquant à la vision aiguisée."
+        },
+        {
+          "name": "Meguru Bachira",
+          "role": "Personnage secondaire",
+          "description": "Dribbleur instinctif."
+        }
+      ]
+    },
+    {
+      "mal_id": 121496,
+      "title": "Solo Leveling",
+      "title_original": "나 혼자만 레벨업",
+      "alternative_titles": [
+        "Solo Leveling"
+      ],
+      "chapters": 201,
+      "score": 8.66,
+      "author": "Chugong, DUBU",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "date": "2018-03-04",
+      "status": "Finished",
+      "synopsis": "Le chasseur le plus faible devient surpuissant.",
+      "media": {
+        "cover": "assets/images/solo-leveling.jpg",
+        "trailer": "assets/videos/solo-leveling.mp4",
+        "audio": "assets/audio/solo-leveling.mp3"
+      },
+      "characters": [
+        {
+          "name": "Sung Jin-Woo",
+          "role": "Protagoniste",
+          "description": "Chasseur qui monte en niveau."
+        },
+        {
+          "name": "Cha Hae-In",
+          "role": "Personnage secondaire",
+          "description": "Chasseuse de rang S."
+        }
+      ]
+    },
+    {
+      "mal_id": 117195,
+      "title": "Wind Breaker",
+      "title_original": "WIND BREAKER",
+      "alternative_titles": [
+        "Wind Breaker"
+      ],
+      "chapters": null,
+      "score": 8.12,
+      "author": "Satoru Nii",
+      "genres": [
+        "Action",
+        "School"
+      ],
+      "date": "2021-01-13",
+      "status": "Publishing",
+      "synopsis": "Des lycéens bagarreurs protègent leur quartier.",
+      "media": {
+        "cover": "assets/images/wind-breaker.jpg",
+        "trailer": "assets/videos/wind-breaker.mp4",
+        "audio": "assets/audio/wind-breaker.mp3"
+      },
+      "characters": [
+        {
+          "name": "Haruka Sakura",
+          "role": "Protagoniste",
+          "description": "Combattant solitaire."
+        },
+        {
+          "name": "Hajime Umemiya",
+          "role": "Personnage secondaire",
+          "description": "Chef de Furin."
+        }
+      ]
+    },
+    {
+      "mal_id": 128595,
+      "title": "Sakamoto Days",
+      "title_original": "SAKAMOTO DAYS",
+      "alternative_titles": [
+        "Sakamoto Days"
+      ],
+      "chapters": null,
+      "score": 8.51,
+      "author": "Yuto Suzuki",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "date": "2020-11-21",
+      "status": "Publishing",
+      "synopsis": "Un ancien tueur devenu épicier reprend du service.",
+      "media": {
+        "cover": "assets/images/sakamoto-days.jpg",
+        "trailer": "assets/videos/sakamoto-days.mp4",
+        "audio": "assets/audio/sakamoto-days.mp3"
+      },
+      "characters": [
+        {
+          "name": "Taro Sakamoto",
+          "role": "Protagoniste",
+          "description": "Tueur retraité."
+        },
+        {
+          "name": "Shin Asakura",
+          "role": "Personnage secondaire",
+          "description": "Télépathe."
+        }
+      ]
+    },
+    {
+      "mal_id": 131586,
+      "title": "Gachiakuta",
+      "title_original": "ガチアクタ",
+      "alternative_titles": [
+        "Gachiakuta"
+      ],
+      "chapters": null,
+      "score": 8.35,
+      "author": "Kei Urana",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "date": "2022-02-16",
+      "status": "Publishing",
+      "synopsis": "Un garçon jeté dans un gouffre de déchets veut se venger.",
+      "media": {
+        "cover": "assets/images/gachiakuta.jpg",
+        "trailer": "assets/videos/gachiakuta.mp4",
+        "audio": "assets/audio/gachiakuta.mp3"
+      },
+      "characters": [
+        {
+          "name": "Rudo",
+          "role": "Protagoniste",
+          "description": "Manieur d'objets vitaux."
+        },
+        {
+          "name": "Enjin",
+          "role": "Personnage secondaire",
+          "description": "Membre des Nettoyeurs."
+        }
+      ]
+    },
+    {
+      "mal_id": 162479,
+      "title": "Kagurabachi",
+      "title_original": "カグラバチ",
+      "alternative_titles": [
+        "Kagurabachi"
+      ],
+      "chapters": null,
+      "score": 8.45,
+      "author": "Takeru Hokazono",
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "date": "2023-09-19",
+      "status": "Publishing",
+      "synopsis": "Un fils de forgeron venge son père avec un sabre enchanté.",
+      "media": {
+        "cover": "assets/images/kagurabachi.jpg",
+        "trailer": "assets/videos/kagurabachi.mp4",
+        "audio": "assets/audio/kagurabachi.mp3"
+      },
+      "characters": [
+        {
+          "name": "Chihiro Rokuhira",
+          "role": "Protagoniste",
+          "description": "Sabreur vengeur."
+        },
+        {
+          "name": "Shiba",
+          "role": "Personnage secondaire",
+          "description": "Allié de la famille."
+        }
+      ]
+    },
+    {
+      "mal_id": 7,
+      "title": "Hajime no Ippo",
+      "title_original": "はじめの一歩",
+      "alternative_titles": [
+        "Hajime no Ippo",
+        "Fighting Spirit"
+      ],
+      "chapters": null,
+      "score": 8.76,
+      "author": "George Morikawa",
+      "genres": [
+        "Sports"
+      ],
+      "date": "1989-09-27",
+      "status": "Publishing",
+      "synopsis": "Un garçon timide devient boxeur.",
+      "media": {
+        "cover": "assets/images/hajime-no-ippo.jpg",
+        "trailer": "assets/videos/hajime-no-ippo.mp4",
+        "audio": "assets/audio/hajime-no-ippo.mp3"
+      },
+      "characters": [
+        {
+          "name": "Ippo Makunouchi",
+          "role": "Protagoniste",
+          "description": "Boxeur persévérant."
+        },
+        {
+          "name": "Mamoru Takamura",
+          "role": "Personnage secondaire",
+          "description": "Champion et mentor."
+        }
+      ]
+    },
+    {
+      "mal_id": 145,
+      "title": "Beck",
+      "title_original": "BECK",
+      "alternative_titles": [
+        "Beck"
+      ],
+      "chapters": 103,
+      "score": 8.68,
+      "author": "Harold Sakuishi",
+      "genres": [
+        "Music",
+        "Drama"
+      ],
+      "date": "1999-06-17",
+      "status": "Finished",
+      "synopsis": "Un adolescent découvre le rock et rejoint un groupe.",
+      "media": {
+        "cover": "assets/images/beck.jpg",
+        "trailer": "assets/videos/beck.mp4",
+        "audio": "assets/audio/beck.mp3"
+      },
+      "characters": [
+        {
+          "name": "Yukio Tanaka",
+          "role": "Protagoniste",
+          "description": "Guitariste et chanteur."
+        },
+        {
+          "name": "Ryusuke Minami",
+          "role": "Personnage secondaire",
+          "description": "Guitariste fondateur."
+        }
+      ]
+    },
+    {
+      "mal_id": 10,
+      "title": "Nana",
+      "title_original": "NANA",
+      "alternative_titles": [
+        "Nana"
+      ],
+      "chapters": null,
+      "score": 8.82,
+      "author": "Ai Yazawa",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "date": "2000-05-26",
+      "status": "On Hiatus",
+      "synopsis": "Deux jeunes femmes du même prénom se lient à Tokyo.",
+      "media": {
+        "cover": "assets/images/nana.jpg",
+        "trailer": "assets/videos/nana.mp4",
+        "audio": "assets/audio/nana.mp3"
+      },
+      "characters": [
+        {
+          "name": "Nana Osaki",
+          "role": "Protagoniste",
+          "description": "Chanteuse punk."
+        },
+        {
+          "name": "Nana Komatsu",
+          "role": "Personnage secondaire",
+          "description": "Jeune femme romantique."
+        }
+      ]
+    },
+    {
+      "mal_id": 102,
+      "title": "Fruits Basket",
+      "title_original": "フルーツバスケット",
+      "alternative_titles": [
+        "Fruits Basket"
+      ],
+      "chapters": 136,
+      "score": 8.62,
+      "author": "Natsuki Takaya",
+      "genres": [
+        "Romance",
+        "Supernatural"
+      ],
+      "date": "1998-07-18",
+      "status": "Finished",
+      "synopsis": "Une orpheline découvre le secret de la famille Soma.",
+      "media": {
+        "cover": "assets/images/fruits-basket.jpg",
+        "trailer": "assets/videos/fruits-basket.mp4",
+        "audio": "assets/audio/fruits-basket.mp3"
+      },
+      "characters": [
+        {
+          "name": "Tohru Honda",
+          "role": "Protagoniste",
+          "description": "Lycéenne bienveillante."
+        },
+        {
+          "name": "Kyo Soma",
+          "role": "Personnage secondaire",
+          "description": "Garçon lié au chat."
+        }
+      ]
+    },
+    {
+      "mal_id": 142,
+      "title": "Akira",
+      "title_original": "AKIRA",
+      "alternative_titles": [
+        "Akira"
+      ],
+      "chapters": 120,
+      "score": 8.72,
+      "author": "Katsuhiro Otomo",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "date": "1982-12-06",
+      "status": "Finished",
+      "synopsis": "À Neo-Tokyo, un pouvoir psychique menace tout.",
+      "media": {
+        "cover": "assets/images/akira.jpg",
+        "trailer": "assets/videos/akira.mp4",
+        "audio": "assets/audio/akira.mp3"
+      },
+      "characters": [
+        {
+          "name": "Shotaro Kaneda",
+          "role": "Protagoniste",
+          "description": "Chef d'une bande de motards."
+        },
+        {
+          "name": "Tetsuo Shima",
+          "role": "Personnage secondaire",
+          "description": "Ami doté de pouvoirs."
+        }
+      ]
+    },
+    {
+      "mal_id": 401,
+      "title": "Kiseijuu (Parasyte)",
+      "title_original": "寄生獣",
+      "alternative_titles": [
+        "Kiseijuu (Parasyte)",
+        "Parasyte"
+      ],
+      "chapters": 64,
+      "score": 8.59,
+      "author": "Hitoshi Iwaaki",
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ],
+      "date": "1988-11-01",
+      "status": "Finished",
+      "synopsis": "Un parasite prend la main droite d'un lycéen.",
+      "media": {
+        "cover": "assets/images/kiseijuu-parasyte.jpg",
+        "trailer": "assets/videos/kiseijuu-parasyte.mp4",
+        "audio": "assets/audio/kiseijuu-parasyte.mp3"
+      },
+      "characters": [
+        {
+          "name": "Shinichi Izumi",
+          "role": "Protagoniste",
+          "description": "Lycéen hôte."
+        },
+        {
+          "name": "Migi",
+          "role": "Personnage secondaire",
+          "description": "Parasite logique."
+        }
+      ]
+    },
+    {
+      "mal_id": 481,
+      "title": "Planetes",
+      "title_original": "プラネテス",
+      "alternative_titles": [
+        "Planetes"
+      ],
+      "chapters": 27,
+      "score": 8.49,
+      "author": "Makoto Yukimura",
+      "genres": [
+        "Sci-Fi",
+        "Drama"
+      ],
+      "date": "1999-01-01",
+      "status": "Finished",
+      "synopsis": "Des éboueurs de l'espace poursuivent leurs rêves.",
+      "media": {
+        "cover": "assets/images/planetes.jpg",
+        "trailer": "assets/videos/planetes.mp4",
+        "audio": "assets/audio/planetes.mp3"
+      },
+      "characters": [
+        {
+          "name": "Hachirota Hoshino",
+          "role": "Protagoniste",
+          "description": "Astronaute ambitieux."
+        },
+        {
+          "name": "Ai Tanabe",
+          "role": "Personnage secondaire",
+          "description": "Recrue idéaliste."
+        }
+      ]
+    },
+    {
+      "mal_id": 664,
+      "title": "Akatsuki no Yona",
+      "title_original": "暁のヨナ",
+      "alternative_titles": [
+        "Akatsuki no Yona",
+        "Yona of the Dawn"
+      ],
+      "chapters": null,
+      "score": 8.83,
+      "author": "Mizuho Kusanagi",
+      "genres": [
+        "Adventure",
+        "Romance",
+        "Fantasy"
+      ],
+      "date": "2009-08-05",
+      "status": "Finished",
+      "synopsis": "Une princesse en fuite cherche des dragons légendaires.",
+      "media": {
+        "cover": "assets/images/akatsuki-no-yona.jpg",
+        "trailer": "assets/videos/akatsuki-no-yona.mp4",
+        "audio": "assets/audio/akatsuki-no-yona.mp3"
+      },
+      "characters": [
+        {
+          "name": "Yona",
+          "role": "Protagoniste",
+          "description": "Princesse déterminée."
+        },
+        {
+          "name": "Hak",
+          "role": "Personnage secondaire",
+          "description": "Garde du corps."
+        }
+      ]
+    },
+    {
+      "mal_id": 24294,
+      "title": "Ao Haru Ride",
+      "title_original": "アオハライド",
+      "alternative_titles": [
+        "Ao Haru Ride",
+        "Blue Spring Ride"
+      ],
+      "chapters": 53,
+      "score": 8.16,
+      "author": "Io Sakisaka",
+      "genres": [
+        "Romance",
+        "School"
+      ],
+      "date": "2011-01-13",
+      "status": "Finished",
+      "synopsis": "Des retrouvailles ravivent un premier amour.",
+      "media": {
+        "cover": "assets/images/ao-haru-ride.jpg",
+        "trailer": "assets/videos/ao-haru-ride.mp4",
+        "audio": "assets/audio/ao-haru-ride.mp3"
+      },
+      "characters": [
+        {
+          "name": "Futaba Yoshioka",
+          "role": "Protagoniste",
+          "description": "Lycéenne en quête de sincérité."
+        },
+        {
+          "name": "Kou Mabuchi",
+          "role": "Personnage secondaire",
+          "description": "Ami d'enfance changé."
+        }
+      ]
+    },
+    {
+      "mal_id": 2921,
+      "title": "Kaichou wa Maid-sama!",
+      "title_original": "会長はメイド様！",
+      "alternative_titles": [
+        "Kaichou wa Maid-sama!",
+        "Maid Sama!"
+      ],
+      "chapters": 94,
+      "score": 8.47,
+      "author": "Hiro Fujiwara",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "date": "2005-12-24",
+      "status": "Finished",
+      "synopsis": "Une présidente du conseil travaille en secret comme soubrette.",
+      "media": {
+        "cover": "assets/images/kaichou-wa-maid-sama.jpg",
+        "trailer": "assets/videos/kaichou-wa-maid-sama.mp4",
+        "audio": "assets/audio/kaichou-wa-maid-sama.mp3"
+      },
+      "characters": [
+        {
+          "name": "Misaki Ayuzawa",
+          "role": "Protagoniste",
+          "description": "Présidente stricte."
+        },
+        {
+          "name": "Takumi Usui",
+          "role": "Personnage secondaire",
+          "description": "Élève populaire."
+        }
+      ]
+    },
+    {
+      "mal_id": 3649,
+      "title": "Kimi ni Todoke",
+      "title_original": "君に届け",
+      "alternative_titles": [
+        "Kimi ni Todoke",
+        "From Me to You"
+      ],
+      "chapters": 125,
+      "score": 8.39,
+      "author": "Karuho Shiina",
+      "genres": [
+        "Romance",
+        "School"
+      ],
+      "date": "2005-09-13",
+      "status": "Finished",
+      "synopsis": "Une fille incomprise s'ouvre aux autres.",
+      "media": {
+        "cover": "assets/images/kimi-ni-todoke.jpg",
+        "trailer": "assets/videos/kimi-ni-todoke.mp4",
+        "audio": "assets/audio/kimi-ni-todoke.mp3"
+      },
+      "characters": [
+        {
+          "name": "Sawako Kuronuma",
+          "role": "Protagoniste",
+          "description": "Lycéenne timide."
+        },
+        {
+          "name": "Shota Kazehaya",
+          "role": "Personnage secondaire",
+          "description": "Garçon solaire."
+        }
+      ]
+    },
+    {
+      "mal_id": 1303,
+      "title": "The Climber (Kokou no Hito)",
+      "title_original": "孤高の人",
+      "alternative_titles": [
+        "The Climber (Kokou no Hito)",
+        "The Climber"
+      ],
+      "chapters": 170,
+      "score": 8.93,
+      "author": "Shinichi Sakamoto",
+      "genres": [
+        "Sports",
+        "Drama"
+      ],
+      "date": "2007-11-01",
+      "status": "Finished",
+      "synopsis": "Un solitaire se consacre à l'alpinisme.",
+      "media": {
+        "cover": "assets/images/the-climber-kokou-no-hito.jpg",
+        "trailer": "assets/videos/the-climber-kokou-no-hito.mp4",
+        "audio": "assets/audio/the-climber-kokou-no-hito.mp3"
+      },
+      "characters": [
+        {
+          "name": "Buntaro Mori",
+          "role": "Protagoniste",
+          "description": "Alpiniste solitaire."
+        },
+        {
+          "name": "Onishi",
+          "role": "Personnage secondaire",
+          "description": "Professeur qui l'initie à l'escalade."
+        }
+      ]
+    },
+    {
+      "mal_id": 9115,
+      "title": "Ketika (Onanie Master Kurosawa)",
+      "title_original": "オナニーマスター黒沢",
+      "alternative_titles": [
+        "Ketika (Onanie Master Kurosawa)",
+        "Onanie Master Kurosawa"
+      ],
+      "chapters": 31,
+      "score": 8.57,
+      "author": "Katsura Ise, Yokota Takuma",
+      "genres": [
+        "Drama",
+        "School"
+      ],
+      "date": "2008-01-01",
+      "status": "Finished",
+      "synopsis": "Un collégien isolé affronte ses fautes et cherche à se racheter.",
+      "media": {
+        "cover": "assets/images/ketika-onanie-master-kurosawa.jpg",
+        "trailer": "assets/videos/ketika-onanie-master-kurosawa.mp4",
+        "audio": "assets/audio/ketika-onanie-master-kurosawa.mp3"
+      },
+      "characters": [
+        {
+          "name": "Kakeru Kurosawa",
+          "role": "Protagoniste",
+          "description": "Élève solitaire."
+        },
+        {
+          "name": "Aya Kitahara",
+          "role": "Personnage secondaire",
+          "description": "Camarade de classe harcelée."
+        }
+      ]
+    },
+    {
+      "mal_id": 418,
+      "title": "Mushishi",
+      "title_original": "蟲師",
+      "alternative_titles": [
+        "Mushishi"
+      ],
+      "chapters": 50,
+      "score": 8.79,
+      "author": "Yuki Urushibara",
+      "genres": [
+        "Mystery",
+        "Supernatural"
+      ],
+      "date": "1999-01-01",
+      "status": "Finished",
+      "synopsis": "Un voyageur étudie des formes de vie mystérieuses.",
+      "media": {
+        "cover": "assets/images/mushishi.jpg",
+        "trailer": "assets/videos/mushishi.mp4",
+        "audio": "assets/audio/mushishi.mp3"
+      },
+      "characters": [
+        {
+          "name": "Ginko",
+          "role": "Protagoniste",
+          "description": "Maître des mushi."
+        },
+        {
+          "name": "Tanyu Karibusa",
+          "role": "Personnage secondaire",
+          "description": "Gardienne des archives."
+        }
+      ]
+    },
+    {
+      "mal_id": 4,
+      "title": "Yokohama Kaidashi Kikou",
+      "title_original": "ヨコハマ買い出し紀行",
+      "alternative_titles": [
+        "Yokohama Kaidashi Kikou",
+        "Yokohama Shopping Log"
+      ],
+      "chapters": 142,
+      "score": 8.74,
+      "author": "Hitoshi Ashinano",
+      "genres": [
+        "Slice of Life",
+        "Sci-Fi"
+      ],
+      "date": "1994-04-25",
+      "status": "Finished",
+      "synopsis": "Une androïde tient un café dans un monde paisible et déclinant.",
+      "media": {
+        "cover": "assets/images/yokohama-kaidashi-kikou.jpg",
+        "trailer": "assets/videos/yokohama-kaidashi-kikou.mp4",
+        "audio": "assets/audio/yokohama-kaidashi-kikou.mp3"
+      },
+      "characters": [
+        {
+          "name": "Alpha Hatsuseno",
+          "role": "Protagoniste",
+          "description": "Androïde gérante de café."
+        },
+        {
+          "name": "Kokone",
+          "role": "Personnage secondaire",
+          "description": "Androïde coursière."
+        }
+      ]
+    },
+    {
+      "mal_id": 60,
+      "title": "Claymore",
+      "title_original": "CLAYMORE",
+      "alternative_titles": [
+        "Claymore"
+      ],
+      "chapters": 159,
+      "score": 8.38,
+      "author": "Norihiro Yagi",
+      "genres": [
+        "Action",
+        "Dark Fantasy"
+      ],
+      "date": "2001-05-06",
+      "status": "Finished",
+      "synopsis": "Des guerrières hybrides chassent des démons.",
+      "media": {
+        "cover": "assets/images/claymore.jpg",
+        "trailer": "assets/videos/claymore.mp4",
+        "audio": "assets/audio/claymore.mp3"
+      },
+      "characters": [
+        {
+          "name": "Clare",
+          "role": "Protagoniste",
+          "description": "Guerrière vengeresse."
+        },
+        {
+          "name": "Teresa",
+          "role": "Personnage secondaire",
+          "description": "La plus forte de sa génération."
+        }
+      ]
+    },
+    {
+      "mal_id": 14893,
+      "title": "Monogatari Series: First Season",
+      "title_original": "化物語",
+      "alternative_titles": [
+        "Monogatari Series: First Season",
+        "Bakemonogatari"
+      ],
+      "chapters": null,
+      "score": 8.85,
+      "author": "NisiOisin",
+      "genres": [
+        "Mystery",
+        "Supernatural"
+      ],
+      "date": "2006-11-01",
+      "status": "Finished",
+      "synopsis": "Un lycéen aide des filles touchées par des esprits.",
+      "media": {
+        "cover": "assets/images/monogatari-series-first-season.jpg",
+        "trailer": "assets/videos/monogatari-series-first-season.mp4",
+        "audio": "assets/audio/monogatari-series-first-season.mp3"
+      },
+      "characters": [
+        {
+          "name": "Koyomi Araragi",
+          "role": "Protagoniste",
+          "description": "Ancien vampire."
+        },
+        {
+          "name": "Hitagi Senjogahara",
+          "role": "Personnage secondaire",
+          "description": "Lycéenne au poids disparu."
+        }
+      ]
+    },
+    {
+      "mal_id": 28,
+      "title": "Gintama",
+      "title_original": "銀魂",
+      "alternative_titles": [
+        "Gintama"
+      ],
+      "chapters": 709,
+      "score": 8.65,
+      "author": "Hideaki Sorachi",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "date": "2003-12-08",
+      "status": "Finished",
+      "synopsis": "Un samouraï homme à tout faire dans un Edo envahi par des aliens.",
+      "media": {
+        "cover": "assets/images/gintama.jpg",
+        "trailer": "assets/videos/gintama.mp4",
+        "audio": "assets/audio/gintama.mp3"
+      },
+      "characters": [
+        {
+          "name": "Gintoki Sakata",
+          "role": "Protagoniste",
+          "description": "Samouraï désinvolte."
+        },
+        {
+          "name": "Kagura",
+          "role": "Personnage secondaire",
+          "description": "Jeune fille du clan Yato."
+        }
+      ]
+    },
+    {
+      "mal_id": 44,
+      "title": "Rurouni Kenshin",
+      "title_original": "るろうに剣心",
+      "alternative_titles": [
+        "Rurouni Kenshin"
+      ],
+      "chapters": 259,
+      "score": 8.31,
+      "author": "Nobuhiro Watsuki",
+      "genres": [
+        "Action",
+        "Historical"
+      ],
+      "date": "1994-04-12",
+      "status": "Finished",
+      "synopsis": "Un ancien assassin jure de ne plus tuer.",
+      "media": {
+        "cover": "assets/images/rurouni-kenshin.jpg",
+        "trailer": "assets/videos/rurouni-kenshin.mp4",
+        "audio": "assets/audio/rurouni-kenshin.mp3"
+      },
+      "characters": [
+        {
+          "name": "Kenshin Himura",
+          "role": "Protagoniste",
+          "description": "Sabreur vagabond."
+        },
+        {
+          "name": "Kaoru Kamiya",
+          "role": "Personnage secondaire",
+          "description": "Maîtresse de dojo."
+        }
+      ]
+    },
+    {
+      "mal_id": 53,
+      "title": "Yu Yu Hakusho",
+      "title_original": "幽☆遊☆白書",
+      "alternative_titles": [
+        "Yu Yu Hakusho"
+      ],
+      "chapters": 175,
+      "score": 8.36,
+      "author": "Yoshihiro Togashi",
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "date": "1990-11-20",
+      "status": "Finished",
+      "synopsis": "Un délinquant mort devient détective des esprits.",
+      "media": {
+        "cover": "assets/images/yu-yu-hakusho.jpg",
+        "trailer": "assets/videos/yu-yu-hakusho.mp4",
+        "audio": "assets/audio/yu-yu-hakusho.mp3"
+      },
+      "characters": [
+        {
+          "name": "Yusuke Urameshi",
+          "role": "Protagoniste",
+          "description": "Détective spirituel."
+        },
+        {
+          "name": "Kazuma Kuwabara",
+          "role": "Personnage secondaire",
+          "description": "Rival et ami."
+        }
+      ]
+    },
+    {
+      "mal_id": 988,
+      "title": "Inuyasha",
+      "title_original": "犬夜叉",
+      "alternative_titles": [
+        "Inuyasha"
+      ],
+      "chapters": 558,
+      "score": 8.04,
+      "author": "Rumiko Takahashi",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "date": "1996-11-13",
+      "status": "Finished",
+      "synopsis": "Une collégienne est projetée dans le Japon féodal.",
+      "media": {
+        "cover": "assets/images/inuyasha.jpg",
+        "trailer": "assets/videos/inuyasha.mp4",
+        "audio": "assets/audio/inuyasha.mp3"
+      },
+      "characters": [
+        {
+          "name": "Inuyasha",
+          "role": "Protagoniste",
+          "description": "Demi-démon."
+        },
+        {
+          "name": "Kagome Higurashi",
+          "role": "Personnage secondaire",
+          "description": "Collégienne venue du présent."
+        }
+      ]
+    },
+    {
+      "mal_id": 74,
+      "title": "Fairy Tail",
+      "title_original": "FAIRY TAIL",
+      "alternative_titles": [
+        "Fairy Tail"
+      ],
+      "chapters": 545,
+      "score": 7.57,
+      "author": "Hiro Mashima",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "date": "2006-08-02",
+      "status": "Finished",
+      "synopsis": "Les aventures d'une guilde de mages.",
+      "media": {
+        "cover": "assets/images/fairy-tail.jpg",
+        "trailer": "assets/videos/fairy-tail.mp4",
+        "audio": "assets/audio/fairy-tail.mp3"
+      },
+      "characters": [
+        {
+          "name": "Natsu Dragneel",
+          "role": "Protagoniste",
+          "description": "Chasseur de dragons."
+        },
+        {
+          "name": "Lucy Heartfilia",
+          "role": "Personnage secondaire",
+          "description": "Mage des esprits célestes."
+        }
+      ]
+    },
+    {
+      "mal_id": 442,
+      "title": "Gantz",
+      "title_original": "GANTZ",
+      "alternative_titles": [
+        "Gantz"
+      ],
+      "chapters": 383,
+      "score": 8.14,
+      "author": "Hiroya Oku",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Horror"
+      ],
+      "date": "2000-07-01",
+      "status": "Finished",
+      "synopsis": "Des morts sont forcés de chasser des extraterrestres.",
+      "media": {
+        "cover": "assets/images/gantz.jpg",
+        "trailer": "assets/videos/gantz.mp4",
+        "audio": "assets/audio/gantz.mp3"
+      },
+      "characters": [
+        {
+          "name": "Kei Kurono",
+          "role": "Protagoniste",
+          "description": "Lycéen recruté."
+        },
+        {
+          "name": "Masaru Kato",
+          "role": "Personnage secondaire",
+          "description": "Ami d'enfance courageux."
+        }
+      ]
+    },
+    {
+      "mal_id": 6444,
+      "title": "Bakuman.",
+      "title_original": "バクマン。",
+      "alternative_titles": [
+        "Bakuman.",
+        "Bakuman"
+      ],
+      "chapters": 176,
+      "score": 8.53,
+      "author": "Tsugumi Ohba, Takeshi Obata",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "date": "2008-08-11",
+      "status": "Finished",
+      "synopsis": "Deux garçons veulent devenir mangakas.",
+      "media": {
+        "cover": "assets/images/bakuman.jpg",
+        "trailer": "assets/videos/bakuman.mp4",
+        "audio": "assets/audio/bakuman.mp3"
+      },
+      "characters": [
+        {
+          "name": "Moritaka Mashiro",
+          "role": "Protagoniste",
+          "description": "Dessinateur."
+        },
+        {
+          "name": "Akito Takagi",
+          "role": "Personnage secondaire",
+          "description": "Scénariste."
+        }
+      ]
+    },
+    {
+      "mal_id": 11592,
+      "title": "Noragami",
+      "title_original": "ノラガミ",
+      "alternative_titles": [
+        "Noragami"
+      ],
+      "chapters": 109,
+      "score": 8.33,
+      "author": "Adachitoka",
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "date": "2010-12-06",
+      "status": "Finished",
+      "synopsis": "Un dieu mineur rêve d'avoir son sanctuaire.",
+      "media": {
+        "cover": "assets/images/noragami.jpg",
+        "trailer": "assets/videos/noragami.mp4",
+        "audio": "assets/audio/noragami.mp3"
+      },
+      "characters": [
+        {
+          "name": "Yato",
+          "role": "Protagoniste",
+          "description": "Dieu sans temple."
+        },
+        {
+          "name": "Hiyori Iki",
+          "role": "Personnage secondaire",
+          "description": "Lycéenne liée à Yato."
+        }
+      ]
+    },
+    {
+      "mal_id": 55215,
+      "title": "ReLIFE",
+      "title_original": "ReLIFE",
+      "alternative_titles": [
+        "ReLIFE"
+      ],
+      "chapters": 238,
+      "score": 8.61,
+      "author": "Sou Yayoi",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "date": "2013-10-12",
+      "status": "Finished",
+      "synopsis": "Un adulte redevient lycéen grâce à une expérience.",
+      "media": {
+        "cover": "assets/images/relife.jpg",
+        "trailer": "assets/videos/relife.mp4",
+        "audio": "assets/audio/relife.mp3"
+      },
+      "characters": [
+        {
+          "name": "Arata Kaizaki",
+          "role": "Protagoniste",
+          "description": "Homme rajeuni."
+        },
+        {
+          "name": "Chizuru Hishiro",
+          "role": "Personnage secondaire",
+          "description": "Élève brillante et réservée."
+        }
+      ]
+    },
+    {
+      "mal_id": 56805,
+      "title": "Koe no Katachi",
+      "title_original": "聲の形",
+      "alternative_titles": [
+        "Koe no Katachi",
+        "A Silent Voice"
+      ],
+      "chapters": 64,
+      "score": 8.86,
+      "author": "Yoshitoki Oima",
+      "genres": [
+        "Drama",
+        "School"
+      ],
+      "date": "2013-08-07",
+      "status": "Finished",
+      "synopsis": "Un ancien harceleur cherche à se racheter auprès d'une fille sourde.",
+      "media": {
+        "cover": "assets/images/koe-no-katachi.jpg",
+        "trailer": "assets/videos/koe-no-katachi.mp4",
+        "audio": "assets/audio/koe-no-katachi.mp3"
+      },
+      "characters": [
+        {
+          "name": "Shoya Ishida",
+          "role": "Protagoniste",
+          "description": "Jeune homme rongé par le remords."
+        },
+        {
+          "name": "Shoko Nishimiya",
+          "role": "Personnage secondaire",
+          "description": "Jeune fille sourde."
+        }
+      ]
+    },
+    {
+      "mal_id": 98720,
+      "title": "Jumyou wo Kaitotte Moratta",
+      "title_original": "寿命を買い取ってもらった。一年につき、一万円で。",
+      "alternative_titles": [
+        "Jumyou wo Kaitotte Moratta",
+        "Three Days of Happiness"
+      ],
+      "chapters": 18,
+      "score": 8.78,
+      "author": "Sugaru Miaki, Shouichi Taguchi",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "date": "2016-01-01",
+      "status": "Finished",
+      "synopsis": "Un jeune homme vend des années de sa vie.",
+      "media": {
+        "cover": "assets/images/jumyou-wo-kaitotte-moratta.jpg",
+        "trailer": "assets/videos/jumyou-wo-kaitotte-moratta.mp4",
+        "audio": "assets/audio/jumyou-wo-kaitotte-moratta.mp3"
+      },
+      "characters": [
+        {
+          "name": "Kusunoki",
+          "role": "Protagoniste",
+          "description": "Étudiant désabusé."
+        },
+        {
+          "name": "Miyagi",
+          "role": "Personnage secondaire",
+          "description": "Surveillante chargée de l'observer."
+        }
+      ]
+    },
+    {
+      "mal_id": 78523,
+      "title": "Dungeon Meshi",
+      "title_original": "ダンジョン飯",
+      "alternative_titles": [
+        "Dungeon Meshi",
+        "Delicious in Dungeon"
+      ],
+      "chapters": 97,
+      "score": 8.89,
+      "author": "Ryoko Kui",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "date": "2014-02-15",
+      "status": "Finished",
+      "synopsis": "Des aventuriers cuisinent les monstres d'un donjon.",
+      "media": {
+        "cover": "assets/images/dungeon-meshi.jpg",
+        "trailer": "assets/videos/dungeon-meshi.mp4",
+        "audio": "assets/audio/dungeon-meshi.mp3"
+      },
+      "characters": [
+        {
+          "name": "Laios",
+          "role": "Protagoniste",
+          "description": "Chef d'équipe passionné de monstres."
+        },
+        {
+          "name": "Marcille",
+          "role": "Personnage secondaire",
+          "description": "Magicienne elfe."
+        }
+      ]
+    },
+    {
+      "mal_id": 85135,
+      "title": "Made in Abyss",
+      "title_original": "メイドインアビス",
+      "alternative_titles": [
+        "Made in Abyss"
+      ],
+      "chapters": null,
+      "score": 8.77,
+      "author": "Akihito Tsukushi",
+      "genres": [
+        "Adventure",
+        "Dark Fantasy"
+      ],
+      "date": "2012-10-20",
+      "status": "Publishing",
+      "synopsis": "Une exploratrice descend dans un gouffre immense.",
+      "media": {
+        "cover": "assets/images/made-in-abyss.jpg",
+        "trailer": "assets/videos/made-in-abyss.mp4",
+        "audio": "assets/audio/made-in-abyss.mp3"
+      },
+      "characters": [
+        {
+          "name": "Riko",
+          "role": "Protagoniste",
+          "description": "Jeune exploratrice."
+        },
+        {
+          "name": "Reg",
+          "role": "Personnage secondaire",
+          "description": "Garçon robot."
+        }
+      ]
+    },
+    {
+      "mal_id": 91941,
+      "title": "Tongari Boushi no Atelier",
+      "title_original": "とんがり帽子のアトリエ",
+      "alternative_titles": [
+        "Tongari Boushi no Atelier",
+        "Witch Hat Atelier"
+      ],
+      "chapters": null,
+      "score": 8.76,
+      "author": "Kamome Shirahama",
+      "genres": [
+        "Fantasy",
+        "Adventure"
+      ],
+      "date": "2016-07-22",
+      "status": "Publishing",
+      "synopsis": "Une fillette découvre le secret de la magie dessinée.",
+      "media": {
+        "cover": "assets/images/tongari-boushi-no-atelier.jpg",
+        "trailer": "assets/videos/tongari-boushi-no-atelier.mp4",
+        "audio": "assets/audio/tongari-boushi-no-atelier.mp3"
+      },
+      "characters": [
+        {
+          "name": "Coco",
+          "role": "Protagoniste",
+          "description": "Apprentie sorcière."
+        },
+        {
+          "name": "Qifrey",
+          "role": "Personnage secondaire",
+          "description": "Maître de l'atelier."
+        }
+      ]
+    },
+    {
+      "mal_id": 104565,
+      "title": "Beastars",
+      "title_original": "BEASTARS",
+      "alternative_titles": [
+        "Beastars"
+      ],
+      "chapters": 196,
+      "score": 8.32,
+      "author": "Paru Itagaki",
+      "genres": [
+        "Drama",
+        "Psychological"
+      ],
+      "date": "2016-09-08",
+      "status": "Finished",
+      "synopsis": "Des tensions entre carnivores et herbivores dans un lycée.",
+      "media": {
+        "cover": "assets/images/beastars.jpg",
+        "trailer": "assets/videos/beastars.mp4",
+        "audio": "assets/audio/beastars.mp3"
+      },
+      "characters": [
+        {
+          "name": "Legoshi",
+          "role": "Protagoniste",
+          "description": "Loup gris réservé."
+        },
+        {
+          "name": "Haru",
+          "role": "Personnage secondaire",
+          "description": "Lapine naine."
+        }
+      ]
+    },
+    {
+      "mal_id": 99007,
+      "title": "Golden Kamuy",
+      "title_original": "ゴールデンカムイ",
+      "alternative_titles": [
+        "Golden Kamuy"
+      ],
+      "chapters": 314,
+      "score": 8.81,
+      "author": "Satoru Noda",
+      "genres": [
+        "Adventure",
+        "Historical"
+      ],
+      "date": "2014-08-21",
+      "status": "Finished",
+      "synopsis": "La chasse à un trésor aïnou à Hokkaido.",
+      "media": {
+        "cover": "assets/images/golden-kamuy.jpg",
+        "trailer": "assets/videos/golden-kamuy.mp4",
+        "audio": "assets/audio/golden-kamuy.mp3"
+      },
+      "characters": [
+        {
+          "name": "Saichi Sugimoto",
+          "role": "Protagoniste",
+          "description": "Vétéran de guerre."
+        },
+        {
+          "name": "Asirpa",
+          "role": "Personnage secondaire",
+          "description": "Jeune chasseuse aïnoue."
+        }
+      ]
+    },
+    {
+      "mal_id": 114793,
+      "title": "Blue Period",
+      "title_original": "ブルーピリオド",
+      "alternative_titles": [
+        "Blue Period"
+      ],
+      "chapters": null,
+      "score": 8.48,
+      "author": "Tsubasa Yamaguchi",
+      "genres": [
+        "Drama",
+        "School"
+      ],
+      "date": "2017-06-24",
+      "status": "Publishing",
+      "synopsis": "Un lycéen se passionne pour la peinture.",
+      "media": {
+        "cover": "assets/images/blue-period.jpg",
+        "trailer": "assets/videos/blue-period.mp4",
+        "audio": "assets/audio/blue-period.mp3"
+      },
+      "characters": [
+        {
+          "name": "Yatora Yaguchi",
+          "role": "Protagoniste",
+          "description": "Élève devenu artiste."
+        },
+        {
+          "name": "Ryuji Ayukawa",
+          "role": "Personnage secondaire",
+          "description": "Camarade du club d'art."
+        }
+      ]
+    },
+    {
+      "mal_id": 107237,
+      "title": "20th Century Boys: Uchuujin",
+      "title_original": "21世紀少年",
+      "alternative_titles": [
+        "20th Century Boys: Uchuujin",
+        "21st Century Boys"
+      ],
+      "chapters": 16,
+      "score": 8.2,
+      "author": "Naoki Urasawa",
+      "genres": [
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "date": "2007-01-01",
+      "status": "Finished",
+      "synopsis": "Conclusion de l'affaire Ami.",
+      "media": {
+        "cover": "assets/images/20th-century-boys-uchuujin.jpg",
+        "trailer": "assets/videos/20th-century-boys-uchuujin.mp4",
+        "audio": "assets/audio/20th-century-boys-uchuujin.mp3"
+      },
+      "characters": [
+        {
+          "name": "Kenji Endo",
+          "role": "Protagoniste",
+          "description": "Héros de retour."
+        },
+        {
+          "name": "Kanna Endo",
+          "role": "Personnage secondaire",
+          "description": "Nièce de Kenji."
+        }
+      ]
+    },
+    {
+      "mal_id": 100664,
+      "title": "Komi-san wa Comyushou desu",
+      "title_original": "古見さんは、コミュ症です。",
+      "alternative_titles": [
+        "Komi-san wa Comyushou desu",
+        "Komi Can't Communicate"
+      ],
+      "chapters": null,
+      "score": 7.98,
+      "author": "Tomohito Oda",
+      "genres": [
+        "Comedy",
+        "School"
+      ],
+      "date": "2016-05-18",
+      "status": "Finished",
+      "synopsis": "Une lycéenne très anxieuse veut se faire cent amis.",
+      "media": {
+        "cover": "assets/images/komi-san-wa-comyushou-desu.jpg",
+        "trailer": "assets/videos/komi-san-wa-comyushou-desu.mp4",
+        "audio": "assets/audio/komi-san-wa-comyushou-desu.mp3"
+      },
+      "characters": [
+        {
+          "name": "Shoko Komi",
+          "role": "Protagoniste",
+          "description": "Élève admirée mais muette."
+        },
+        {
+          "name": "Hitohito Tadano",
+          "role": "Personnage secondaire",
+          "description": "Premier ami de Komi."
+        }
+      ]
+    },
+    {
+      "mal_id": 106625,
+      "title": "Ijiranaide Nagatoro-san",
+      "title_original": "イジらないで、長瀞さん",
+      "alternative_titles": [
+        "Ijiranaide Nagatoro-san",
+        "Don't Toy with Me, Miss Nagatoro"
+      ],
+      "chapters": 154,
+      "score": 7.76,
+      "author": "Nanashi",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "date": "2017-11-01",
+      "status": "Finished",
+      "synopsis": "Une élève taquine un camarade timide.",
+      "media": {
+        "cover": "assets/images/ijiranaide-nagatoro-san.jpg",
+        "trailer": "assets/videos/ijiranaide-nagatoro-san.mp4",
+        "audio": "assets/audio/ijiranaide-nagatoro-san.mp3"
+      },
+      "characters": [
+        {
+          "name": "Hayase Nagatoro",
+          "role": "Protagoniste",
+          "description": "Lycéenne espiègle."
+        },
+        {
+          "name": "Naoto Hachioji",
+          "role": "Personnage secondaire",
+          "description": "Élève passionné de dessin."
+        }
+      ]
+    },
+    {
+      "mal_id": 112268,
+      "title": "Sono Bisque Doll wa Koi wo Suru",
+      "title_original": "その着せ替え人形は恋をする",
+      "alternative_titles": [
+        "Sono Bisque Doll wa Koi wo Suru",
+        "My Dress-Up Darling"
+      ],
+      "chapters": null,
+      "score": 8.25,
+      "author": "Shinichi Fukuda",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "date": "2018-01-19",
+      "status": "Finished",
+      "synopsis": "Un apprenti artisan aide une fan de cosplay.",
+      "media": {
+        "cover": "assets/images/sono-bisque-doll-wa-koi-wo-suru.jpg",
+        "trailer": "assets/videos/sono-bisque-doll-wa-koi-wo-suru.mp4",
+        "audio": "assets/audio/sono-bisque-doll-wa-koi-wo-suru.mp3"
+      },
+      "characters": [
+        {
+          "name": "Wakana Gojo",
+          "role": "Protagoniste",
+          "description": "Passionné de poupées hina."
+        },
+        {
+          "name": "Marin Kitagawa",
+          "role": "Personnage secondaire",
+          "description": "Cosplayeuse enthousiaste."
+        }
+      ]
+    },
+    {
+      "mal_id": 103851,
+      "title": "Horimiya",
+      "title_original": "ホリミヤ",
+      "alternative_titles": [
+        "Horimiya"
+      ],
+      "chapters": 142,
+      "score": 8.44,
+      "author": "HERO, Daisuke Hagiwara",
+      "genres": [
+        "Romance",
+        "School"
+      ],
+      "date": "2011-10-18",
+      "status": "Finished",
+      "synopsis": "Deux élèves découvrent leurs facettes cachées.",
+      "media": {
+        "cover": "assets/images/horimiya.jpg",
+        "trailer": "assets/videos/horimiya.mp4",
+        "audio": "assets/audio/horimiya.mp3"
+      },
+      "characters": [
+        {
+          "name": "Kyoko Hori",
+          "role": "Protagoniste",
+          "description": "Lycéenne populaire."
+        },
+        {
+          "name": "Izumi Miyamura",
+          "role": "Personnage secondaire",
+          "description": "Garçon discret."
+        }
+      ]
+    },
+    {
+      "mal_id": 89357,
+      "title": "Wotaku ni Koi wa Muzukashii",
+      "title_original": "ヲタクに恋は難しい",
+      "alternative_titles": [
+        "Wotaku ni Koi wa Muzukashii",
+        "Wotakoi"
+      ],
+      "chapters": 86,
+      "score": 8.34,
+      "author": "Fujita",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "date": "2015-04-30",
+      "status": "Finished",
+      "synopsis": "La vie amoureuse d'employés otakus.",
+      "media": {
+        "cover": "assets/images/wotaku-ni-koi-wa-muzukashii.jpg",
+        "trailer": "assets/videos/wotaku-ni-koi-wa-muzukashii.mp4",
+        "audio": "assets/audio/wotaku-ni-koi-wa-muzukashii.mp3"
+      },
+      "characters": [
+        {
+          "name": "Narumi Momose",
+          "role": "Protagoniste",
+          "description": "Fujoshi discrète au bureau."
+        },
+        {
+          "name": "Hirotaka Nifuji",
+          "role": "Personnage secondaire",
+          "description": "Gamer."
+        }
+      ]
+    },
+    {
+      "mal_id": 908,
+      "title": "Soul Eater",
+      "title_original": "ソウルイーター",
+      "alternative_titles": [
+        "Soul Eater"
+      ],
+      "chapters": 117,
+      "score": 8.13,
+      "author": "Atsushi Ohkubo",
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "date": "2004-05-12",
+      "status": "Finished",
+      "synopsis": "Des élèves forment des duos arme et meister.",
+      "media": {
+        "cover": "assets/images/soul-eater.jpg",
+        "trailer": "assets/videos/soul-eater.mp4",
+        "audio": "assets/audio/soul-eater.mp3"
+      },
+      "characters": [
+        {
+          "name": "Maka Albarn",
+          "role": "Protagoniste",
+          "description": "Meister studieuse."
+        },
+        {
+          "name": "Soul Eater Evans",
+          "role": "Personnage secondaire",
+          "description": "Arme-faux."
+        }
+      ]
+    },
+    {
+      "mal_id": 91154,
+      "title": "Fire Force (Enen no Shouboutai)",
+      "title_original": "炎炎ノ消防隊",
+      "alternative_titles": [
+        "Fire Force (Enen no Shouboutai)",
+        "Fire Force"
+      ],
+      "chapters": 304,
+      "score": 7.89,
+      "author": "Atsushi Ohkubo",
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "date": "2015-09-23",
+      "status": "Finished",
+      "synopsis": "Des pompiers combattent des torches humaines.",
+      "media": {
+        "cover": "assets/images/fire-force-enen-no-shouboutai.jpg",
+        "trailer": "assets/videos/fire-force-enen-no-shouboutai.mp4",
+        "audio": "assets/audio/fire-force-enen-no-shouboutai.mp3"
+      },
+      "characters": [
+        {
+          "name": "Shinra Kusakabe",
+          "role": "Protagoniste",
+          "description": "Pompier aux pieds enflammés."
+        },
+        {
+          "name": "Arthur Boyle",
+          "role": "Personnage secondaire",
+          "description": "Manieur d'épée de plasma."
+        }
+      ]
+    },
+    {
+      "mal_id": 110737,
+      "title": "Mashle",
+      "title_original": "マッシュル",
+      "alternative_titles": [
+        "Mashle",
+        "Mashle: Magic and Muscles"
+      ],
+      "chapters": 162,
+      "score": 7.85,
+      "author": "Hajime Komoto",
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "date": "2020-01-27",
+      "status": "Finished",
+      "synopsis": "Un garçon sans magie compte sur ses muscles.",
+      "media": {
+        "cover": "assets/images/mashle.jpg",
+        "trailer": "assets/videos/mashle.mp4",
+        "audio": "assets/audio/mashle.mp3"
+      },
+      "characters": [
+        {
+          "name": "Mash Burnedead",
+          "role": "Protagoniste",
+          "description": "Colosse sans magie."
+        },
+        {
+          "name": "Finn Ames",
+          "role": "Personnage secondaire",
+          "description": "Ami de Mash."
+        }
+      ]
+    },
+    {
+      "mal_id": 127907,
+      "title": "Undead Unluck",
+      "title_original": "アンデッドアンラック",
+      "alternative_titles": [
+        "Undead Unluck"
+      ],
+      "chapters": null,
+      "score": 8.18,
+      "author": "Yoshifumi Tozuka",
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "date": "2020-01-20",
+      "status": "Finished",
+      "synopsis": "Un immortel et une porteuse de malchance font équipe.",
+      "media": {
+        "cover": "assets/images/undead-unluck.jpg",
+        "trailer": "assets/videos/undead-unluck.mp4",
+        "audio": "assets/audio/undead-unluck.mp3"
+      },
+      "characters": [
+        {
+          "name": "Andy",
+          "role": "Protagoniste",
+          "description": "Homme immortel."
+        },
+        {
+          "name": "Fuuko Izumo",
+          "role": "Personnage secondaire",
+          "description": "Porteuse de malchance."
+        }
+      ]
+    },
+    {
+      "mal_id": 108556,
+      "title": "Hell's Paradise (Jigokuraku)",
+      "title_original": "地獄楽",
+      "alternative_titles": [
+        "Hell's Paradise (Jigokuraku)",
+        "Hell's Paradise"
+      ],
+      "chapters": 127,
+      "score": 8.32,
+      "author": "Yuji Kaku",
+      "genres": [
+        "Action",
+        "Dark Fantasy"
+      ],
+      "date": "2018-01-22",
+      "status": "Finished",
+      "synopsis": "Des condamnés cherchent l'élixir de vie sur une île.",
+      "media": {
+        "cover": "assets/images/hell-s-paradise-jigokuraku.jpg",
+        "trailer": "assets/videos/hell-s-paradise-jigokuraku.mp4",
+        "audio": "assets/audio/hell-s-paradise-jigokuraku.mp3"
+      },
+      "characters": [
+        {
+          "name": "Gabimaru",
+          "role": "Protagoniste",
+          "description": "Ninja condamné."
+        },
+        {
+          "name": "Sagiri",
+          "role": "Personnage secondaire",
+          "description": "Exécutrice."
+        }
+      ]
+    },
+    {
+      "mal_id": 115710,
+      "title": "Record of Ragnarok",
+      "title_original": "終末のワルキューレ",
+      "alternative_titles": [
+        "Record of Ragnarok",
+        "Shuumatsu no Valkyrie"
+      ],
+      "chapters": null,
+      "score": 8.22,
+      "author": "Shinya Umemura, Takumi Fukui, Ajichika",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "date": "2017-11-25",
+      "status": "Publishing",
+      "synopsis": "Des duels entre dieux et humains décident du sort de l'humanité.",
+      "media": {
+        "cover": "assets/images/record-of-ragnarok.jpg",
+        "trailer": "assets/videos/record-of-ragnarok.mp4",
+        "audio": "assets/audio/record-of-ragnarok.mp3"
+      },
+      "characters": [
+        {
+          "name": "Brunhilde",
+          "role": "Protagoniste",
+          "description": "Valkyrie."
+        },
+        {
+          "name": "Adam",
+          "role": "Personnage secondaire",
+          "description": "Premier homme."
+        }
+      ]
+    },
+    {
+      "mal_id": 104493,
+      "title": "Kengan Ashura",
+      "title_original": "ケンガンアシュラ",
+      "alternative_titles": [
+        "Kengan Ashura"
+      ],
+      "chapters": 237,
+      "score": 8.37,
+      "author": "Yabako Sandrovich, Daromeon",
+      "genres": [
+        "Action",
+        "Sports"
+      ],
+      "date": "2012-04-18",
+      "status": "Finished",
+      "synopsis": "Des entreprises règlent leurs litiges par des combats.",
+      "media": {
+        "cover": "assets/images/kengan-ashura.jpg",
+        "trailer": "assets/videos/kengan-ashura.mp4",
+        "audio": "assets/audio/kengan-ashura.mp3"
+      },
+      "characters": [
+        {
+          "name": "Tokita Ohma",
+          "role": "Protagoniste",
+          "description": "Combattant."
+        },
+        {
+          "name": "Kazuo Yamashita",
+          "role": "Personnage secondaire",
+          "description": "Employé devenu manager."
+        }
+      ]
+    },
+    {
+      "mal_id": 24692,
+      "title": "Baki the Grappler",
+      "title_original": "グラップラー刃牙",
+      "alternative_titles": [
+        "Baki the Grappler"
+      ],
+      "chapters": 371,
+      "score": 7.84,
+      "author": "Keisuke Itagaki",
+      "genres": [
+        "Action",
+        "Sports"
+      ],
+      "date": "1991-10-01",
+      "status": "Finished",
+      "synopsis": "Un jeune combattant veut surpasser son père.",
+      "media": {
+        "cover": "assets/images/baki-the-grappler.jpg",
+        "trailer": "assets/videos/baki-the-grappler.mp4",
+        "audio": "assets/audio/baki-the-grappler.mp3"
+      },
+      "characters": [
+        {
+          "name": "Baki Hanma",
+          "role": "Protagoniste",
+          "description": "Lutteur prodige."
+        },
+        {
+          "name": "Yujiro Hanma",
+          "role": "Personnage secondaire",
+          "description": "Père redoutable."
+        }
+      ]
+    },
+    {
+      "mal_id": 1155,
+      "title": "D.Gray-man",
+      "title_original": "D.Gray-man",
+      "alternative_titles": [
+        "D.Gray-man"
+      ],
+      "chapters": null,
+      "score": 8.28,
+      "author": "Katsura Hoshino",
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "date": "2004-05-31",
+      "status": "Publishing",
+      "synopsis": "Un exorciste combat les Akuma.",
+      "media": {
+        "cover": "assets/images/d-gray-man.jpg",
+        "trailer": "assets/videos/d-gray-man.mp4",
+        "audio": "assets/audio/d-gray-man.mp3"
+      },
+      "characters": [
+        {
+          "name": "Allen Walker",
+          "role": "Protagoniste",
+          "description": "Jeune exorciste."
+        },
+        {
+          "name": "Lenalee Lee",
+          "role": "Personnage secondaire",
+          "description": "Exorciste."
+        }
+      ]
+    },
+    {
+      "mal_id": 175,
+      "title": "Katekyo Hitman Reborn!",
+      "title_original": "家庭教師ヒットマンREBORN!",
+      "alternative_titles": [
+        "Katekyo Hitman Reborn!",
+        "Reborn!"
+      ],
+      "chapters": 409,
+      "score": 8.24,
+      "author": "Akira Amano",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "date": "2004-05-24",
+      "status": "Finished",
+      "synopsis": "Un collégien est formé pour diriger une mafia.",
+      "media": {
+        "cover": "assets/images/katekyo-hitman-reborn.jpg",
+        "trailer": "assets/videos/katekyo-hitman-reborn.mp4",
+        "audio": "assets/audio/katekyo-hitman-reborn.mp3"
+      },
+      "characters": [
+        {
+          "name": "Tsunayoshi Sawada",
+          "role": "Protagoniste",
+          "description": "Héritier malgré lui."
+        },
+        {
+          "name": "Reborn",
+          "role": "Personnage secondaire",
+          "description": "Tuteur et tueur à gages."
+        }
+      ]
+    },
+    {
+      "mal_id": 14790,
+      "title": "Magi: The Labyrinth of Magic",
+      "title_original": "マギ",
+      "alternative_titles": [
+        "Magi: The Labyrinth of Magic",
+        "Magi"
+      ],
+      "chapters": 369,
+      "score": 8.35,
+      "author": "Shinobu Ohtaka",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "date": "2009-06-03",
+      "status": "Finished",
+      "synopsis": "Un jeune magicien explore des donjons.",
+      "media": {
+        "cover": "assets/images/magi-the-labyrinth-of-magic.jpg",
+        "trailer": "assets/videos/magi-the-labyrinth-of-magic.mp4",
+        "audio": "assets/audio/magi-the-labyrinth-of-magic.mp3"
+      },
+      "characters": [
+        {
+          "name": "Aladdin",
+          "role": "Protagoniste",
+          "description": "Magi."
+        },
+        {
+          "name": "Alibaba Saluja",
+          "role": "Personnage secondaire",
+          "description": "Aventurier."
+        }
+      ]
+    },
+    {
+      "mal_id": 39883,
+      "title": "Ansatsu Kyoushitsu",
+      "title_original": "暗殺教室",
+      "alternative_titles": [
+        "Ansatsu Kyoushitsu",
+        "Assassination Classroom"
+      ],
+      "chapters": 187,
+      "score": 8.38,
+      "author": "Yusei Matsui",
+      "genres": [
+        "Action",
+        "Comedy",
+        "School"
+      ],
+      "date": "2012-07-02",
+      "status": "Finished",
+      "synopsis": "Une classe doit assassiner son professeur.",
+      "media": {
+        "cover": "assets/images/ansatsu-kyoushitsu.jpg",
+        "trailer": "assets/videos/ansatsu-kyoushitsu.mp4",
+        "audio": "assets/audio/ansatsu-kyoushitsu.mp3"
+      },
+      "characters": [
+        {
+          "name": "Koro-sensei",
+          "role": "Protagoniste",
+          "description": "Professeur à tentacules."
+        },
+        {
+          "name": "Nagisa Shiota",
+          "role": "Personnage secondaire",
+          "description": "Élève discret."
+        }
+      ]
+    }
+  ]
+}

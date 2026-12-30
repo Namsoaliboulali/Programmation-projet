@@ -1,0 +1,58 @@
+
+{
+  "data": [
+    {
+      "mal_id": 2,
+      "title": "Berserk",
+      "title_original": "ベルセルク",
+      "alternative_titles": [
+        "Berserk",
+        "Beruseruku"
+      ],
+      "chapters": null,
+      "score": 9.47,
+      "author": "Kentaro Miura",
+      "genres": [
+        "Dark Fantasy",
+        "Action"
+      ],
+      "date": "1989-08-25",
+      "status": "Publishing",
+      "synopsis": "Un guerrier solitaire evolue dans un monde sombre.",
+      "media": {
+        "cover": "assets/images/berserk.jpg",
+        "trailer": "assets/videos/berserk.mp4",
+        "audio": "assets/audio/berserk.mp3"
+      },
+      "characters": [
+        {
+          "name": "Guts",
+          "role": "Protagoniste",
+          "description": "Un guerrier surnomme le guerrier noir."
+        },
+        {
+          "name": "Griffith",
+          "role": "Personnage secondaire",
+          "description": "Un chef charismatique."
+        }
+      ]
+    },
+    {
+      "mal_id": 3,
+      "title": "Ancien manga",
+      "chapters": 25,
+      "score": 8.5
+    },
+    {
+      "mal_id": 4,
+      "title": "Manga de test",
+      "chapters": 12,
+      "score": 7.8,
+      "author": "Auteur inconnu",
+      "genres": [
+        "Action",
+        "Aventure"
+      ]
+    }
+  ]
+}
